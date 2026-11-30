@@ -3194,24 +3194,30 @@
       "minutos": 0,
       "fluxo": "Extração e Consolidação Transitória e SCI",
       "real": true
+    },
+    {
+      "automacao": "suframa_confirmacao",
+      "data_hora": "2026-11-30T13:43:48-03:00",
+      "quantidade": 20,
+      "minutos": 100
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-11-30T13:10:25-03:00",
-  "total_minutos": 9582.3,
-  "itens": 2937,
-  "execucoes": 461,
+  "atualizado_em": "2026-11-30T13:44:01-03:00",
+  "total_minutos": 9682.3,
+  "itens": 2957,
+  "execucoes": 462,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
     {
       "id": "suframa_confirmacao",
-      "itens": 696,
-      "execucoes": 35,
-      "minutos": 3480.0,
+      "itens": 716,
+      "execucoes": 36,
+      "minutos": 3580.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-11-27T13:44:31-03:00",
-      "ultima_quantidade": 17,
+      "ultima_execucao": "2026-11-30T13:43:48-03:00",
+      "ultima_quantidade": 20,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
@@ -3390,7 +3396,7 @@
     },
     {
       "mes": "2026-11",
-      "minutos": 4110.3
+      "minutos": 4210.3
     }
   ],
   "programadas": []
