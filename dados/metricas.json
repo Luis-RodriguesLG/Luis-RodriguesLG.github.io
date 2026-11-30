@@ -3154,13 +3154,29 @@
       "minutos": 0,
       "fluxo": "Extração e Consolidação Transitória e SCI",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-11-30T09:43:03-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Relatório de Manifestação",
+      "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-11-30T09:43:03-03:00",
+      "quantidade": 1,
+      "minutos": 0.5,
+      "fluxo": "Alerta no Teams",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-11-30T08:41:28-03:00",
-  "total_minutos": 9577.8,
-  "itens": 2932,
-  "execucoes": 456,
+  "atualizado_em": "2026-11-30T09:43:14-03:00",
+  "total_minutos": 9579.3,
+  "itens": 2934,
+  "execucoes": 458,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3246,11 +3262,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 260,
-      "execucoes": 260,
-      "minutos": 336.5,
+      "itens": 262,
+      "execucoes": 262,
+      "minutos": 338.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-11-30T08:34:31-03:00",
+      "ultima_execucao": "2026-11-30T09:43:03-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3258,16 +3274,16 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-08-17",
-          "execucoes": 71,
-          "minutos_total": 71.0
+          "execucoes": 72,
+          "minutos_total": 72.0
         },
         {
           "nome": "Alerta no Teams",
           "minutos": 0.5,
           "freq": "dias úteis · Teams",
           "inicio": "2026-09-28",
-          "execucoes": 43,
-          "minutos_total": 21.5,
+          "execucoes": 44,
+          "minutos_total": 22.0,
           "grupo": "Relatório de Manifestação"
         },
         {
@@ -3350,7 +3366,7 @@
     },
     {
       "mes": "2026-11",
-      "minutos": 4105.8
+      "minutos": 4107.3
     }
   ],
   "programadas": []
