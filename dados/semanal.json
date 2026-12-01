@@ -1,0 +1,1789 @@
+{
+  "atualizado_em": "2026-12-01T11:07:24-03:00",
+  "por_inicio": {
+    "2026-08-10": {
+      "inicio": "2026-08-10",
+      "fim": "2026-08-16",
+      "completa": true,
+      "periodo": "10/08 a 16/08/2026",
+      "detalhe_texto": "• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 5,
+      "itens": 5,
+      "fluxos": 0,
+      "robos": 5,
+      "por_automacao": [
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": []
+    },
+    "2026-08-17": {
+      "inicio": "2026-08-17",
+      "fim": "2026-08-23",
+      "completa": true,
+      "periodo": "17/08 a 23/08/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **2**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 12,
+      "itens": 57,
+      "fluxos": 5,
+      "robos": 7,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 2,
+          "itens": 47
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-08-24": {
+      "inicio": "2026-08-24",
+      "fim": "2026-08-30",
+      "completa": true,
+      "periodo": "24/08 a 30/08/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 11,
+      "itens": 31,
+      "fluxos": 5,
+      "robos": 6,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 21
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-08-31": {
+      "inicio": "2026-08-31",
+      "fim": "2026-09-06",
+      "completa": true,
+      "periodo": "31/08 a 06/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 11,
+      "itens": 35,
+      "fluxos": 5,
+      "robos": 6,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 25
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-09-07": {
+      "inicio": "2026-09-07",
+      "fim": "2026-09-13",
+      "completa": true,
+      "periodo": "07/09 a 13/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **6**\n\n• Relatório diário de Manifestação (QIVE): **4**",
+      "inclui_estimativas": true,
+      "execucoes": 10,
+      "itens": 10,
+      "fluxos": 6,
+      "robos": 4,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 6,
+          "itens": 6
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 4,
+          "itens": 4
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 2
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    "2026-09-14": {
+      "inicio": "2026-09-14",
+      "fim": "2026-09-20",
+      "completa": true,
+      "periodo": "14/09 a 20/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **10**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 15,
+      "itens": 15,
+      "fluxos": 10,
+      "robos": 5,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 10,
+          "itens": 10
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-09-21": {
+      "inicio": "2026-09-21",
+      "fim": "2026-09-27",
+      "completa": true,
+      "periodo": "21/09 a 27/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **10**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **2**",
+      "inclui_estimativas": true,
+      "execucoes": 17,
+      "itens": 81,
+      "fluxos": 10,
+      "robos": 7,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 10,
+          "itens": 10
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 2,
+          "itens": 66
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-09-28": {
+      "inicio": "2026-09-28",
+      "fim": "2026-10-04",
+      "completa": true,
+      "periodo": "28/09 a 04/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **18**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **2**\n\n• Alteração no Cadastro de Clientes: **2**",
+      "inclui_estimativas": true,
+      "execucoes": 30,
+      "itens": 324,
+      "fluxos": 18,
+      "robos": 12,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 18,
+          "itens": 18
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 3,
+          "itens": 109
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 2,
+          "itens": 71
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 2,
+          "itens": 121
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 3
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-10-05": {
+      "inicio": "2026-10-05",
+      "fim": "2026-10-11",
+      "completa": true,
+      "periodo": "05/10 a 11/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **21**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **4**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **2**\n\n• Alteração no Cadastro de Clientes: **1**",
+      "inclui_estimativas": true,
+      "execucoes": 33,
+      "itens": 241,
+      "fluxos": 21,
+      "robos": 12,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 21,
+          "itens": 21
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 4,
+          "itens": 130
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 2,
+          "itens": 73
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 1,
+          "itens": 12
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-10-12": {
+      "inicio": "2026-10-12",
+      "fim": "2026-10-18",
+      "completa": true,
+      "periodo": "12/10 a 18/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **16**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3**\n\n• Relatório diário de Manifestação (QIVE): **4**\n\n• Confirmação de recebimento SUFRAMA: **3**",
+      "inclui_estimativas": true,
+      "execucoes": 26,
+      "itens": 212,
+      "fluxos": 16,
+      "robos": 10,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 16,
+          "itens": 16
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 3,
+          "itens": 128
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 4,
+          "itens": 4
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 3,
+          "itens": 64
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 4
+        },
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 4
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 2
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    "2026-10-19": {
+      "inicio": "2026-10-19",
+      "fim": "2026-10-25",
+      "completa": true,
+      "periodo": "19/10 a 25/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **21**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **2**\n\n• Relatório diário de Manifestação (QIVE): **6**\n\n• Confirmação de recebimento SUFRAMA: **5**",
+      "inclui_estimativas": true,
+      "execucoes": 34,
+      "itens": 197,
+      "fluxos": 21,
+      "robos": 13,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 21,
+          "itens": 21
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 2,
+          "itens": 103
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 6,
+          "itens": 6
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 5,
+          "itens": 67
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 6
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 5
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    "2026-10-26": {
+      "inicio": "2026-10-26",
+      "fim": "2026-11-01",
+      "completa": true,
+      "periodo": "26/10 a 01/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **22**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **5**\n\n• Alteração no Cadastro de Clientes: **2**",
+      "inclui_estimativas": true,
+      "execucoes": 35,
+      "itens": 213,
+      "fluxos": 22,
+      "robos": 13,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 22,
+          "itens": 22
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 60
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 5,
+          "itens": 99
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 2,
+          "itens": 27
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 4
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-11-02": {
+      "inicio": "2026-11-02",
+      "fim": "2026-11-08",
+      "completa": true,
+      "periodo": "02/11 a 08/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **23**\n\n• Lançamento de Remessa: **3**\n\n• Relatório diário de Manifestação (QIVE): **3**\n\n• Confirmação de recebimento SUFRAMA: **3**",
+      "inclui_estimativas": false,
+      "execucoes": 32,
+      "itens": 80,
+      "fluxos": 23,
+      "robos": 9,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 23,
+          "itens": 23
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 3,
+          "itens": 14
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 3,
+          "itens": 3
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 3,
+          "itens": 40
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-11-09": {
+      "inicio": "2026-11-09",
+      "fim": "2026-11-15",
+      "completa": true,
+      "periodo": "09/11 a 15/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24**\n\n• Lançamento de Armazém: **4**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **5**\n\n• Alteração no Cadastro de Clientes: **1**",
+      "inclui_estimativas": false,
+      "execucoes": 39,
+      "itens": 323,
+      "fluxos": 24,
+      "robos": 15,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 24,
+          "itens": 24
+        },
+        {
+          "id": "lancamento_armazem",
+          "nome": "Lançamento de Armazém",
+          "execucoes": 4,
+          "itens": 69
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 5,
+          "itens": 102
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 1,
+          "itens": 123
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 4
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 6
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    "2026-11-16": {
+      "inicio": "2026-11-16",
+      "fim": "2026-11-22",
+      "completa": true,
+      "periodo": "16/11 a 22/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34**\n\n• Lançamento de Armazém: **17**\n\n• Lançamento de Remessa: **20**\n\n• Relatório diário de Manifestação (QIVE): **4**\n\n• Confirmação de recebimento SUFRAMA: **4**\n\n• Alteração no Cadastro de Clientes: **6**",
+      "inclui_estimativas": false,
+      "execucoes": 85,
+      "itens": 791,
+      "fluxos": 34,
+      "robos": 51,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 34,
+          "itens": 34
+        },
+        {
+          "id": "lancamento_armazem",
+          "nome": "Lançamento de Armazém",
+          "execucoes": 17,
+          "itens": 445
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 20,
+          "itens": 137
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 4,
+          "itens": 4
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 4,
+          "itens": 66
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 6,
+          "itens": 105
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 12
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-11-23": {
+      "inicio": "2026-11-23",
+      "fim": "2026-11-29",
+      "completa": true,
+      "periodo": "23/11 a 29/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **10**\n\n• Lançamento de Remessa: **6**\n\n• Relatório diário de Manifestação (QIVE): **1**\n\n• Confirmação de recebimento SUFRAMA: **4**",
+      "inclui_estimativas": false,
+      "execucoes": 59,
+      "itens": 315,
+      "fluxos": 38,
+      "robos": 21,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 38,
+          "itens": 38
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 10,
+          "itens": 195
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 6,
+          "itens": 33
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 1,
+          "itens": 1
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 4,
+          "itens": 48
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 17
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 4
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    "2026-11-30": {
+      "inicio": "2026-11-30",
+      "fim": "2026-12-06",
+      "completa": false,
+      "periodo": "30/11 a 06/12/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **16**\n\n• Confirmação de recebimento SUFRAMA: **1**",
+      "inclui_estimativas": false,
+      "execucoes": 17,
+      "itens": 36,
+      "fluxos": 16,
+      "robos": 1,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 16,
+          "itens": 16
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 1,
+          "itens": 20
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 2
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 10
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 1
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 2
+        }
+      ]
+    }
+  },
+  "semanas": [
+    {
+      "inicio": "2026-08-10",
+      "fim": "2026-08-16",
+      "completa": true,
+      "periodo": "10/08 a 16/08/2026",
+      "detalhe_texto": "• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 5,
+      "itens": 5,
+      "fluxos": 0,
+      "robos": 5,
+      "por_automacao": [
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": []
+    },
+    {
+      "inicio": "2026-08-17",
+      "fim": "2026-08-23",
+      "completa": true,
+      "periodo": "17/08 a 23/08/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **2**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 12,
+      "itens": 57,
+      "fluxos": 5,
+      "robos": 7,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 2,
+          "itens": 47
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-08-24",
+      "fim": "2026-08-30",
+      "completa": true,
+      "periodo": "24/08 a 30/08/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 11,
+      "itens": 31,
+      "fluxos": 5,
+      "robos": 6,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 21
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-08-31",
+      "fim": "2026-09-06",
+      "completa": true,
+      "periodo": "31/08 a 06/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 11,
+      "itens": 35,
+      "fluxos": 5,
+      "robos": 6,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 25
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-09-07",
+      "fim": "2026-09-13",
+      "completa": true,
+      "periodo": "07/09 a 13/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **6**\n\n• Relatório diário de Manifestação (QIVE): **4**",
+      "inclui_estimativas": true,
+      "execucoes": 10,
+      "itens": 10,
+      "fluxos": 6,
+      "robos": 4,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 6,
+          "itens": 6
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 4,
+          "itens": 4
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 2
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    {
+      "inicio": "2026-09-14",
+      "fim": "2026-09-20",
+      "completa": true,
+      "periodo": "14/09 a 20/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **10**\n\n• Relatório diário de Manifestação (QIVE): **5**",
+      "inclui_estimativas": true,
+      "execucoes": 15,
+      "itens": 15,
+      "fluxos": 10,
+      "robos": 5,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 10,
+          "itens": 10
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-09-21",
+      "fim": "2026-09-27",
+      "completa": true,
+      "periodo": "21/09 a 27/09/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **10**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **2**",
+      "inclui_estimativas": true,
+      "execucoes": 17,
+      "itens": 81,
+      "fluxos": 10,
+      "robos": 7,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 10,
+          "itens": 10
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 2,
+          "itens": 66
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-09-28",
+      "fim": "2026-10-04",
+      "completa": true,
+      "periodo": "28/09 a 04/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **18**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **2**\n\n• Alteração no Cadastro de Clientes: **2**",
+      "inclui_estimativas": true,
+      "execucoes": 30,
+      "itens": 324,
+      "fluxos": 18,
+      "robos": 12,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 18,
+          "itens": 18
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 3,
+          "itens": 109
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 2,
+          "itens": 71
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 2,
+          "itens": 121
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 3
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-10-05",
+      "fim": "2026-10-11",
+      "completa": true,
+      "periodo": "05/10 a 11/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **21**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **4**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **2**\n\n• Alteração no Cadastro de Clientes: **1**",
+      "inclui_estimativas": true,
+      "execucoes": 33,
+      "itens": 241,
+      "fluxos": 21,
+      "robos": 12,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 21,
+          "itens": 21
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 4,
+          "itens": 130
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 2,
+          "itens": 73
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 1,
+          "itens": 12
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 3
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-10-12",
+      "fim": "2026-10-18",
+      "completa": true,
+      "periodo": "12/10 a 18/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **16**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3**\n\n• Relatório diário de Manifestação (QIVE): **4**\n\n• Confirmação de recebimento SUFRAMA: **3**",
+      "inclui_estimativas": true,
+      "execucoes": 26,
+      "itens": 212,
+      "fluxos": 16,
+      "robos": 10,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 16,
+          "itens": 16
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 3,
+          "itens": 128
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 4,
+          "itens": 4
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 3,
+          "itens": 64
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 4
+        },
+        {
+          "nome": "Atualização de bases",
+          "execucoes": 2
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 4
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 2
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    {
+      "inicio": "2026-10-19",
+      "fim": "2026-10-25",
+      "completa": true,
+      "periodo": "19/10 a 25/10/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **21**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **2**\n\n• Relatório diário de Manifestação (QIVE): **6**\n\n• Confirmação de recebimento SUFRAMA: **5**",
+      "inclui_estimativas": true,
+      "execucoes": 34,
+      "itens": 197,
+      "fluxos": 21,
+      "robos": 13,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 21,
+          "itens": 21
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 2,
+          "itens": 103
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 6,
+          "itens": 6
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 5,
+          "itens": 67
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 6
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 5
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    {
+      "inicio": "2026-10-26",
+      "fim": "2026-11-01",
+      "completa": true,
+      "periodo": "26/10 a 01/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **22**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **5**\n\n• Alteração no Cadastro de Clientes: **2**",
+      "inclui_estimativas": true,
+      "execucoes": 35,
+      "itens": 213,
+      "fluxos": 22,
+      "robos": 13,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 22,
+          "itens": 22
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 60
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 5,
+          "itens": 99
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 2,
+          "itens": 27
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 4
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-11-02",
+      "fim": "2026-11-08",
+      "completa": true,
+      "periodo": "02/11 a 08/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **23**\n\n• Lançamento de Remessa: **3**\n\n• Relatório diário de Manifestação (QIVE): **3**\n\n• Confirmação de recebimento SUFRAMA: **3**",
+      "inclui_estimativas": false,
+      "execucoes": 32,
+      "itens": 80,
+      "fluxos": 23,
+      "robos": 9,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 23,
+          "itens": 23
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 3,
+          "itens": 14
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 3,
+          "itens": 3
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 3,
+          "itens": 40
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Intercompany semanal (APB e ACR)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-11-09",
+      "fim": "2026-11-15",
+      "completa": true,
+      "periodo": "09/11 a 15/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24**\n\n• Lançamento de Armazém: **4**\n\n• Relatório diário de Manifestação (QIVE): **5**\n\n• Confirmação de recebimento SUFRAMA: **5**\n\n• Alteração no Cadastro de Clientes: **1**",
+      "inclui_estimativas": false,
+      "execucoes": 39,
+      "itens": 323,
+      "fluxos": 24,
+      "robos": 15,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 24,
+          "itens": 24
+        },
+        {
+          "id": "lancamento_armazem",
+          "nome": "Lançamento de Armazém",
+          "execucoes": 4,
+          "itens": 69
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 5,
+          "itens": 5
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 5,
+          "itens": 102
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 1,
+          "itens": 123
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 4
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 5
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 6
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 4
+        }
+      ]
+    },
+    {
+      "inicio": "2026-11-16",
+      "fim": "2026-11-22",
+      "completa": true,
+      "periodo": "16/11 a 22/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34**\n\n• Lançamento de Armazém: **17**\n\n• Lançamento de Remessa: **20**\n\n• Relatório diário de Manifestação (QIVE): **4**\n\n• Confirmação de recebimento SUFRAMA: **4**\n\n• Alteração no Cadastro de Clientes: **6**",
+      "inclui_estimativas": false,
+      "execucoes": 85,
+      "itens": 791,
+      "fluxos": 34,
+      "robos": 51,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 34,
+          "itens": 34
+        },
+        {
+          "id": "lancamento_armazem",
+          "nome": "Lançamento de Armazém",
+          "execucoes": 17,
+          "itens": 445
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 20,
+          "itens": 137
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 4,
+          "itens": 4
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 4,
+          "itens": 66
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 6,
+          "itens": 105
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 12
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 5
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-11-23",
+      "fim": "2026-11-29",
+      "completa": true,
+      "periodo": "23/11 a 29/11/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38**\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **10**\n\n• Lançamento de Remessa: **6**\n\n• Relatório diário de Manifestação (QIVE): **1**\n\n• Confirmação de recebimento SUFRAMA: **4**",
+      "inclui_estimativas": false,
+      "execucoes": 59,
+      "itens": 315,
+      "fluxos": 38,
+      "robos": 21,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 38,
+          "itens": 38
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 10,
+          "itens": 195
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 6,
+          "itens": 33
+        },
+        {
+          "id": "qive_manifestacao",
+          "nome": "Relatório diário de Manifestação (QIVE)",
+          "execucoes": 1,
+          "itens": 1
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 4,
+          "itens": 48
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 5
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 17
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 4
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 7
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-11-30",
+      "fim": "2026-12-06",
+      "completa": false,
+      "periodo": "30/11 a 06/12/2026",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **16**\n\n• Confirmação de recebimento SUFRAMA: **1**",
+      "inclui_estimativas": false,
+      "execucoes": 17,
+      "itens": 36,
+      "fluxos": 16,
+      "robos": 1,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 16,
+          "itens": 16
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 1,
+          "itens": 20
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Alerta no Teams",
+          "execucoes": 2
+        },
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 10
+        },
+        {
+          "nome": "Confirmações SIMNAC",
+          "execucoes": 1
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 1
+        },
+        {
+          "nome": "Relatório de Manifestação",
+          "execucoes": 2
+        }
+      ]
+    }
+  ]
+}
