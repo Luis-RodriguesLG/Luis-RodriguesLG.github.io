@@ -3248,13 +3248,21 @@
       "minutos": 0,
       "fluxo": "Extração e Consolidação Transitória e SCI",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-01T08:32:14-03:00",
+      "quantidade": 1,
+      "minutos": 0,
+      "fluxo": "Extração e Consolidação Transitória e SCI",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-11-30T19:49:16-03:00",
+  "atualizado_em": "2026-12-01T08:32:27-03:00",
   "total_minutos": 9683.3,
-  "itens": 2963,
-  "execucoes": 468,
+  "itens": 2964,
+  "execucoes": 469,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3340,11 +3348,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 271,
-      "execucoes": 271,
+      "itens": 272,
+      "execucoes": 272,
       "minutos": 342.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-11-30T19:49:05-03:00",
+      "ultima_execucao": "2026-12-01T08:32:14-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3401,7 +3409,7 @@
           "minutos": 0,
           "freq": "a cada atualização · Teams e SharePoint",
           "inicio": "2026-10-22",
-          "execucoes": 43,
+          "execucoes": 44,
           "minutos_total": 0.0
         }
       ],
@@ -3445,6 +3453,10 @@
     {
       "mes": "2026-11",
       "minutos": 4211.3
+    },
+    {
+      "mes": "2026-12",
+      "minutos": 0.0
     }
   ],
   "programadas": []
