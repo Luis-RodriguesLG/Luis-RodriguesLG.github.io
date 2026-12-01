@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T11:47:25-03:00",
+  "atualizado_em": "2026-12-01T12:19:54-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -865,13 +865,13 @@
       "fim": "2026-12-06",
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
-      "itens_processados": 20,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **20** notas confirmadas",
+      "itens_processados": 40,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **40** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 18,
-      "itens": 37,
+      "execucoes": 19,
+      "itens": 57,
       "fluxos": 17,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -882,8 +882,8 @@
         {
           "id": "suframa_confirmacao",
           "nome": "Confirmação de recebimento SUFRAMA",
-          "execucoes": 1,
-          "itens": 20
+          "execucoes": 2,
+          "itens": 40
         }
       ],
       "por_fluxo": [
@@ -1775,13 +1775,13 @@
       "fim": "2026-12-06",
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
-      "itens_processados": 20,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **20** notas confirmadas",
+      "itens_processados": 40,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **40** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 18,
-      "itens": 37,
+      "execucoes": 19,
+      "itens": 57,
       "fluxos": 17,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -1792,8 +1792,8 @@
         {
           "id": "suframa_confirmacao",
           "nome": "Confirmação de recebimento SUFRAMA",
-          "execucoes": 1,
-          "itens": 20
+          "execucoes": 2,
+          "itens": 40
         }
       ],
       "por_fluxo": [
