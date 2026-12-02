@@ -3302,13 +3302,29 @@
       "minutos": 0,
       "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-02T09:43:05-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Relatório de Manifestação",
+      "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-02T09:43:05-03:00",
+      "quantidade": 1,
+      "minutos": 0.5,
+      "fluxo": "Alerta no Teams",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-02T08:32:06-03:00",
-  "total_minutos": 9788.8,
-  "itens": 2989,
-  "execucoes": 475,
+  "atualizado_em": "2026-12-02T09:43:15-03:00",
+  "total_minutos": 9790.3,
+  "itens": 2991,
+  "execucoes": 477,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3394,11 +3410,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 277,
-      "execucoes": 277,
-      "minutos": 347.5,
+      "itens": 279,
+      "execucoes": 279,
+      "minutos": 349.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-02T08:31:52-03:00",
+      "ultima_execucao": "2026-12-02T09:43:05-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3406,16 +3422,16 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-08-17",
-          "execucoes": 73,
-          "minutos_total": 73.0
+          "execucoes": 74,
+          "minutos_total": 74.0
         },
         {
           "nome": "Alerta no Teams",
           "minutos": 0.5,
           "freq": "dias úteis · Teams",
           "inicio": "2026-09-28",
-          "execucoes": 45,
-          "minutos_total": 22.5,
+          "execucoes": 46,
+          "minutos_total": 23.0,
           "grupo": "Relatório de Manifestação"
         },
         {
@@ -3502,7 +3518,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 105.5
+      "minutos": 107.0
     }
   ],
   "programadas": []
