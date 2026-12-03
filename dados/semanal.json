@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T08:13:49-03:00",
+  "atualizado_em": "2026-12-03T09:43:13-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -866,18 +866,18 @@
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 63,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **26** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **63** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **28** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **63** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 29,
-      "itens": 89,
-      "fluxos": 26,
+      "execucoes": 31,
+      "itens": 91,
+      "fluxos": 28,
       "robos": 3,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 26,
-          "itens": 26
+          "execucoes": 28,
+          "itens": 28
         },
         {
           "id": "suframa_confirmacao",
@@ -889,7 +889,7 @@
       "por_fluxo": [
         {
           "nome": "Alerta no Teams",
-          "execucoes": 3
+          "execucoes": 4
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
@@ -905,7 +905,7 @@
         },
         {
           "nome": "Relatório de Manifestação",
-          "execucoes": 3
+          "execucoes": 4
         }
       ]
     }
@@ -1776,18 +1776,18 @@
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 63,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **26** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **63** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **28** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **63** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 29,
-      "itens": 89,
-      "fluxos": 26,
+      "execucoes": 31,
+      "itens": 91,
+      "fluxos": 28,
       "robos": 3,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 26,
-          "itens": 26
+          "execucoes": 28,
+          "itens": 28
         },
         {
           "id": "suframa_confirmacao",
@@ -1799,7 +1799,7 @@
       "por_fluxo": [
         {
           "nome": "Alerta no Teams",
-          "execucoes": 3
+          "execucoes": 4
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
@@ -1815,7 +1815,7 @@
         },
         {
           "nome": "Relatório de Manifestação",
-          "execucoes": 3
+          "execucoes": 4
         }
       ]
     }
