@@ -3356,13 +3356,21 @@
       "minutos": 0,
       "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-03T08:13:36-03:00",
+      "quantidade": 1,
+      "minutos": 0,
+      "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-03T07:45:47-03:00",
+  "atualizado_em": "2026-12-03T08:13:49-03:00",
   "total_minutos": 9909.3,
-  "itens": 3018,
-  "execucoes": 482,
+  "itens": 3019,
+  "execucoes": 483,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3448,11 +3456,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 283,
-      "execucoes": 283,
+      "itens": 284,
+      "execucoes": 284,
       "minutos": 353.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-03T07:45:34-03:00",
+      "ultima_execucao": "2026-12-03T08:13:36-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3509,7 +3517,7 @@
           "minutos": 0,
           "freq": "a cada atualização · Teams e SharePoint",
           "inicio": "2026-10-22",
-          "execucoes": 47,
+          "execucoes": 48,
           "minutos_total": 0.0
         }
       ],
