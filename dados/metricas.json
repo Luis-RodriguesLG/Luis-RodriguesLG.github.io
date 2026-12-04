@@ -3464,13 +3464,19 @@
       "data_hora": "2026-12-04T14:09:09-03:00",
       "quantidade": 12,
       "minutos": 16.0
+    },
+    {
+      "automacao": "lancamento_remessa",
+      "data_hora": "2026-12-04T14:22:47-03:00",
+      "quantidade": 7,
+      "minutos": 9.33
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-04T14:09:22-03:00",
-  "total_minutos": 10016.3,
-  "itens": 3058,
-  "execucoes": 496,
+  "atualizado_em": "2026-12-04T14:23:01-03:00",
+  "total_minutos": 10025.7,
+  "itens": 3065,
+  "execucoes": 497,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3630,12 +3636,12 @@
     },
     {
       "id": "lancamento_remessa",
-      "itens": 196,
-      "execucoes": 30,
-      "minutos": 261.3,
+      "itens": 203,
+      "execucoes": 31,
+      "minutos": 270.7,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-04T14:09:09-03:00",
-      "ultima_quantidade": 12,
+      "ultima_execucao": "2026-12-04T14:22:47-03:00",
+      "ultima_quantidade": 7,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
@@ -3664,7 +3670,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 333.0
+      "minutos": 342.3
     }
   ],
   "programadas": []
