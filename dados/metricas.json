@@ -3470,13 +3470,19 @@
       "data_hora": "2026-12-04T14:22:47-03:00",
       "quantidade": 7,
       "minutos": 9.33
+    },
+    {
+      "automacao": "visao_credito_bp",
+      "data_hora": "2026-12-04T15:31:36-03:00",
+      "quantidade": 121,
+      "minutos": 363
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-04T14:23:01-03:00",
-  "total_minutos": 10025.7,
-  "itens": 3065,
-  "execucoes": 497,
+  "atualizado_em": "2026-12-04T15:31:47-03:00",
+  "total_minutos": 10388.7,
+  "itens": 3186,
+  "execucoes": 498,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3514,12 +3520,12 @@
     },
     {
       "id": "visao_credito_bp",
-      "itens": 388,
-      "execucoes": 12,
-      "minutos": 1164.0,
+      "itens": 509,
+      "execucoes": 13,
+      "minutos": 1527.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-11-18T10:52:47-03:00",
-      "ultima_quantidade": 33,
+      "ultima_execucao": "2026-12-04T15:31:36-03:00",
+      "ultima_quantidade": 121,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": true,
@@ -3670,7 +3676,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 342.3
+      "minutos": 705.3
     }
   ],
   "programadas": []

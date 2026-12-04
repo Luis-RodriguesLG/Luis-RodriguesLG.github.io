@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T14:23:01-03:00",
+  "atualizado_em": "2026-12-04T15:31:47-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -865,13 +865,13 @@
       "fim": "2026-12-06",
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
-      "itens_processados": 98,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **37** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas",
+      "itens_processados": 219,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **37** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
       "inclui_estimativas": false,
-      "execucoes": 43,
-      "itens": 135,
+      "execucoes": 44,
+      "itens": 256,
       "fluxos": 37,
-      "robos": 6,
+      "robos": 7,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -890,6 +890,12 @@
           "nome": "Confirmação de recebimento SUFRAMA",
           "execucoes": 4,
           "itens": 79
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 1,
+          "itens": 121
         }
       ],
       "por_fluxo": [
@@ -1781,13 +1787,13 @@
       "fim": "2026-12-06",
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
-      "itens_processados": 98,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **37** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas",
+      "itens_processados": 219,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **37** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
       "inclui_estimativas": false,
-      "execucoes": 43,
-      "itens": 135,
+      "execucoes": 44,
+      "itens": 256,
       "fluxos": 37,
-      "robos": 6,
+      "robos": 7,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -1806,6 +1812,12 @@
           "nome": "Confirmação de recebimento SUFRAMA",
           "execucoes": 4,
           "itens": 79
+        },
+        {
+          "id": "visao_credito_bp",
+          "nome": "Alteração no Cadastro de Clientes",
+          "execucoes": 1,
+          "itens": 121
         }
       ],
       "por_fluxo": [
