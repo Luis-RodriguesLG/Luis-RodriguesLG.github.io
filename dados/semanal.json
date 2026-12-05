@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T15:31:47-03:00",
+  "atualizado_em": "2026-12-05T11:47:37-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -866,18 +866,18 @@
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 219,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **37** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
       "inclui_estimativas": false,
-      "execucoes": 44,
-      "itens": 256,
-      "fluxos": 37,
+      "execucoes": 45,
+      "itens": 257,
+      "fluxos": 38,
       "robos": 7,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 37,
-          "itens": 37
+          "execucoes": 38,
+          "itens": 38
         },
         {
           "id": "lancamento_remessa",
@@ -913,7 +913,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 5
+          "execucoes": 6
         },
         {
           "nome": "Relatório de Manifestação",
@@ -1788,18 +1788,18 @@
       "completa": false,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 219,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **37** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
       "inclui_estimativas": false,
-      "execucoes": 44,
-      "itens": 256,
-      "fluxos": 37,
+      "execucoes": 45,
+      "itens": 257,
+      "fluxos": 38,
       "robos": 7,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 37,
-          "itens": 37
+          "execucoes": 38,
+          "itens": 38
         },
         {
           "id": "lancamento_remessa",
@@ -1835,7 +1835,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 5
+          "execucoes": 6
         },
         {
           "nome": "Relatório de Manifestação",
