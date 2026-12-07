@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T09:43:19-03:00",
+  "atualizado_em": "2026-12-07T11:47:42-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -927,18 +927,18 @@
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
       "itens_processados": 0,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **4** execuções",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5** execuções",
       "inclui_estimativas": false,
-      "execucoes": 4,
-      "itens": 4,
-      "fluxos": 4,
+      "execucoes": 5,
+      "itens": 5,
+      "fluxos": 5,
       "robos": 0,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 4,
-          "itens": 4
+          "execucoes": 5,
+          "itens": 5
         }
       ],
       "por_fluxo": [
@@ -949,6 +949,10 @@
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
           "execucoes": 2
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 1
         },
         {
           "nome": "Relatório de Manifestação",
@@ -1884,18 +1888,18 @@
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
       "itens_processados": 0,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **4** execuções",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **5** execuções",
       "inclui_estimativas": false,
-      "execucoes": 4,
-      "itens": 4,
-      "fluxos": 4,
+      "execucoes": 5,
+      "itens": 5,
+      "fluxos": 5,
       "robos": 0,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 4,
-          "itens": 4
+          "execucoes": 5,
+          "itens": 5
         }
       ],
       "por_fluxo": [
@@ -1906,6 +1910,10 @@
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
           "execucoes": 2
+        },
+        {
+          "nome": "Extração de dados (Power BI)",
+          "execucoes": 1
         },
         {
           "nome": "Relatório de Manifestação",
