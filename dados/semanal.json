@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T11:47:30-03:00",
+  "atualizado_em": "2026-12-07T07:33:21-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -863,7 +863,7 @@
     "2026-11-30": {
       "inicio": "2026-11-30",
       "fim": "2026-12-06",
-      "completa": false,
+      "completa": true,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 219,
       "detalhe_texto": "• Fluxos automatizados (Power Automate): **39** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
@@ -918,6 +918,33 @@
         {
           "nome": "Relatório de Manifestação",
           "execucoes": 5
+        }
+      ]
+    },
+    "2026-12-07": {
+      "inicio": "2026-12-07",
+      "fim": "2026-12-13",
+      "completa": false,
+      "periodo": "07/12 a 13/12/2026",
+      "itens_processados": 0,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **1** execução",
+      "inclui_estimativas": false,
+      "execucoes": 1,
+      "itens": 1,
+      "fluxos": 1,
+      "robos": 0,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 1,
+          "itens": 1
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 1
         }
       ]
     }
@@ -1785,7 +1812,7 @@
     {
       "inicio": "2026-11-30",
       "fim": "2026-12-06",
-      "completa": false,
+      "completa": true,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 219,
       "detalhe_texto": "• Fluxos automatizados (Power Automate): **39** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
@@ -1840,6 +1867,33 @@
         {
           "nome": "Relatório de Manifestação",
           "execucoes": 5
+        }
+      ]
+    },
+    {
+      "inicio": "2026-12-07",
+      "fim": "2026-12-13",
+      "completa": false,
+      "periodo": "07/12 a 13/12/2026",
+      "itens_processados": 0,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **1** execução",
+      "inclui_estimativas": false,
+      "execucoes": 1,
+      "itens": 1,
+      "fluxos": 1,
+      "robos": 0,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 1,
+          "itens": 1
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 1
         }
       ]
     }
