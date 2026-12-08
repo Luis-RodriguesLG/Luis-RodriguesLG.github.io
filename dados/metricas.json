@@ -3546,13 +3546,21 @@
       "minutos": 1,
       "fluxo": "Confirmações SIMNAC",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-08T07:20:48-03:00",
+      "quantidade": 1,
+      "minutos": 0,
+      "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-07T14:01:29-03:00",
+  "atualizado_em": "2026-12-08T07:21:04-03:00",
   "total_minutos": 10515.2,
-  "itens": 3217,
-  "execucoes": 507,
+  "itens": 3218,
+  "execucoes": 508,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3638,11 +3646,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 303,
-      "execucoes": 303,
+      "itens": 304,
+      "execucoes": 304,
       "minutos": 375.5,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-07T13:42:14-03:00",
+      "ultima_execucao": "2026-12-08T07:20:48-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3699,7 +3707,7 @@
           "minutos": 0,
           "freq": "a cada atualização · Teams e SharePoint",
           "inicio": "2026-10-22",
-          "execucoes": 53,
+          "execucoes": 54,
           "minutos_total": 0.0
         }
       ],
