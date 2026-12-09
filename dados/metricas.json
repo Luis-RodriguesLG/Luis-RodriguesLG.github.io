@@ -3640,24 +3640,30 @@
       "minutos": 3,
       "fluxo": "Extração de dados (Power BI)",
       "real": true
+    },
+    {
+      "automacao": "suframa_confirmacao",
+      "data_hora": "2026-12-09T11:59:15-03:00",
+      "quantidade": 23,
+      "minutos": 115
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-09T11:47:53-03:00",
-  "total_minutos": 10530.2,
-  "itens": 3229,
-  "execucoes": 519,
+  "atualizado_em": "2026-12-09T11:59:28-03:00",
+  "total_minutos": 10645.2,
+  "itens": 3252,
+  "execucoes": 520,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
     {
       "id": "suframa_confirmacao",
-      "itens": 799,
-      "execucoes": 41,
-      "minutos": 3995.0,
+      "itens": 822,
+      "execucoes": 42,
+      "minutos": 4110.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-08T12:18:13-03:00",
-      "ultima_quantidade": 1,
+      "ultima_execucao": "2026-12-09T11:59:15-03:00",
+      "ultima_quantidade": 23,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
@@ -3840,7 +3846,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 846.8
+      "minutos": 961.8
     }
   ],
   "programadas": []
