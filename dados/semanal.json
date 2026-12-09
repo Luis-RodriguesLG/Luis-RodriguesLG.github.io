@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T11:59:28-03:00",
+  "atualizado_em": "2026-12-09T13:42:29-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -927,18 +927,18 @@
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
       "itens_processados": 47,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **47** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **18** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **47** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 20,
-      "itens": 64,
-      "fluxos": 17,
+      "execucoes": 21,
+      "itens": 65,
+      "fluxos": 18,
       "robos": 3,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 17,
-          "itens": 17
+          "execucoes": 18,
+          "itens": 18
         },
         {
           "id": "suframa_confirmacao",
@@ -958,7 +958,7 @@
         },
         {
           "nome": "Confirmações SIMNAC",
-          "execucoes": 2
+          "execucoes": 3
         },
         {
           "nome": "Extração de dados (Power BI)",
@@ -1898,18 +1898,18 @@
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
       "itens_processados": 47,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **47** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **18** execuções\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **47** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 20,
-      "itens": 64,
-      "fluxos": 17,
+      "execucoes": 21,
+      "itens": 65,
+      "fluxos": 18,
       "robos": 3,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 17,
-          "itens": 17
+          "execucoes": 18,
+          "itens": 18
         },
         {
           "id": "suframa_confirmacao",
@@ -1929,7 +1929,7 @@
         },
         {
           "nome": "Confirmações SIMNAC",
-          "execucoes": 2
+          "execucoes": 3
         },
         {
           "nome": "Extração de dados (Power BI)",
