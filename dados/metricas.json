@@ -3684,13 +3684,21 @@
       "data_hora": "2026-12-10T13:24:35-03:00",
       "quantidade": 7,
       "minutos": 35
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-10T13:42:15-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Confirmações SIMNAC",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-10T13:24:51-03:00",
-  "total_minutos": 10684.2,
-  "itens": 3263,
-  "execucoes": 525,
+  "atualizado_em": "2026-12-10T13:42:28-03:00",
+  "total_minutos": 10685.2,
+  "itens": 3264,
+  "execucoes": 526,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3776,11 +3784,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 318,
-      "execucoes": 318,
-      "minutos": 389.5,
+      "itens": 319,
+      "execucoes": 319,
+      "minutos": 390.5,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-10T11:47:43-03:00",
+      "ultima_execucao": "2026-12-10T13:42:15-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3821,8 +3829,8 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-09-30",
-          "execucoes": 49,
-          "minutos_total": 49.0
+          "execucoes": 50,
+          "minutos_total": 50.0
         },
         {
           "nome": "Atualização de bases",
@@ -3884,7 +3892,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 1000.8
+      "minutos": 1001.8
     }
   ],
   "programadas": []
