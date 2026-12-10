@@ -3682,8 +3682,8 @@
     {
       "automacao": "suframa_confirmacao",
       "data_hora": "2026-12-10T13:24:35-03:00",
-      "quantidade": 7,
-      "minutos": 35
+      "quantidade": 21,
+      "minutos": 105
     },
     {
       "automacao": "fluxos_automatizados",
@@ -3695,21 +3695,21 @@
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-10T14:01:02-03:00",
-  "total_minutos": 10685.2,
-  "itens": 3264,
+  "atualizado_em": "2026-12-10T15:45:35-03:00",
+  "total_minutos": 10755.2,
+  "itens": 3278,
   "execucoes": 526,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
     {
       "id": "suframa_confirmacao",
-      "itens": 829,
+      "itens": 843,
       "execucoes": 43,
-      "minutos": 4145.0,
+      "minutos": 4215.0,
       "sem_estimativa": false,
       "ultima_execucao": "2026-12-10T13:24:35-03:00",
-      "ultima_quantidade": 7,
+      "ultima_quantidade": 21,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
@@ -3892,7 +3892,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 1001.8
+      "minutos": 1071.8
     }
   ],
   "programadas": []

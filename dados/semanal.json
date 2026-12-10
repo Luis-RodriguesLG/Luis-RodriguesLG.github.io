@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T14:01:02-03:00",
+  "atualizado_em": "2026-12-10T15:45:35-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -926,11 +926,11 @@
       "fim": "2026-12-13",
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
-      "itens_processados": 54,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **22** execuções\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **54** notas confirmadas",
+      "itens_processados": 68,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **22** execuções\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **68** notas confirmadas",
       "inclui_estimativas": false,
       "execucoes": 26,
-      "itens": 76,
+      "itens": 90,
       "fluxos": 22,
       "robos": 4,
       "por_automacao": [
@@ -944,7 +944,7 @@
           "id": "suframa_confirmacao",
           "nome": "Confirmação de recebimento SUFRAMA",
           "execucoes": 4,
-          "itens": 54
+          "itens": 68
         }
       ],
       "por_fluxo": [
@@ -1897,11 +1897,11 @@
       "fim": "2026-12-13",
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
-      "itens_processados": 54,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **22** execuções\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **54** notas confirmadas",
+      "itens_processados": 68,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **22** execuções\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **68** notas confirmadas",
       "inclui_estimativas": false,
       "execucoes": 26,
-      "itens": 76,
+      "itens": 90,
       "fluxos": 22,
       "robos": 4,
       "por_automacao": [
@@ -1915,7 +1915,7 @@
           "id": "suframa_confirmacao",
           "nome": "Confirmação de recebimento SUFRAMA",
           "execucoes": 4,
-          "itens": 54
+          "itens": 68
         }
       ],
       "por_fluxo": [
