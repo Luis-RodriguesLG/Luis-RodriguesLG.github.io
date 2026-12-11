@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T08:51:57-03:00",
+  "atualizado_em": "2026-12-11T09:00:44-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -50,19 +50,19 @@
       "fim": "2026-12-13",
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
-      "itens_processados": 8,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **8** execuções · **8** processos",
+      "itens_processados": 9,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **9** execuções · **9** processos",
       "inclui_estimativas": false,
-      "execucoes": 8,
-      "itens": 8,
+      "execucoes": 9,
+      "itens": 9,
       "fluxos": 0,
-      "robos": 8,
+      "robos": 9,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
           "nome": "Conciliação APB (Contas a Pagar)",
-          "execucoes": 8,
-          "itens": 8
+          "execucoes": 9,
+          "itens": 9
         }
       ],
       "por_fluxo": []
@@ -118,19 +118,19 @@
       "fim": "2026-12-13",
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
-      "itens_processados": 8,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **8** execuções · **8** processos",
+      "itens_processados": 9,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **9** execuções · **9** processos",
       "inclui_estimativas": false,
-      "execucoes": 8,
-      "itens": 8,
+      "execucoes": 9,
+      "itens": 9,
       "fluxos": 0,
-      "robos": 8,
+      "robos": 9,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
           "nome": "Conciliação APB (Contas a Pagar)",
-          "execucoes": 8,
-          "itens": 8
+          "execucoes": 9,
+          "itens": 9
         }
       ],
       "por_fluxo": []
