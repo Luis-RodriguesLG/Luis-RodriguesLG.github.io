@@ -3708,13 +3708,29 @@
       "minutos": 0,
       "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-11T09:43:04-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Relatório de Manifestação",
+      "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-11T09:43:04-03:00",
+      "quantidade": 1,
+      "minutos": 0.5,
+      "fluxo": "Alerta no Teams",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-11T09:03:27-03:00",
-  "total_minutos": 10755.2,
-  "itens": 3280,
-  "execucoes": 528,
+  "atualizado_em": "2026-12-11T09:43:17-03:00",
+  "total_minutos": 10756.7,
+  "itens": 3282,
+  "execucoes": 530,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3800,11 +3816,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 321,
-      "execucoes": 321,
-      "minutos": 390.5,
+      "itens": 323,
+      "execucoes": 323,
+      "minutos": 392.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-11T08:16:07-03:00",
+      "ultima_execucao": "2026-12-11T09:43:04-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -3812,16 +3828,16 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-08-17",
-          "execucoes": 79,
-          "minutos_total": 79.0
+          "execucoes": 80,
+          "minutos_total": 80.0
         },
         {
           "nome": "Alerta no Teams",
           "minutos": 0.5,
           "freq": "dias úteis · Teams",
           "inicio": "2026-09-28",
-          "execucoes": 51,
-          "minutos_total": 25.5,
+          "execucoes": 52,
+          "minutos_total": 26.0,
           "grupo": "Relatório de Manifestação"
         },
         {
@@ -3908,7 +3924,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 1071.8
+      "minutos": 1073.3
     }
   ],
   "programadas": []
