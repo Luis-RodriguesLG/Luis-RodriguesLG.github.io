@@ -3746,13 +3746,19 @@
       "minutos": 1,
       "fluxo": "Confirmações SIMNAC",
       "real": true
+    },
+    {
+      "automacao": "lancamento_remessa",
+      "data_hora": "2026-12-12T09:33:10-03:00",
+      "quantidade": 31,
+      "minutos": 41.33
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-11T14:00:40-03:00",
-  "total_minutos": 10875.7,
-  "itens": 3307,
-  "execucoes": 533,
+  "atualizado_em": "2026-12-12T09:33:20-03:00",
+  "total_minutos": 10917.0,
+  "itens": 3338,
+  "execucoes": 534,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -3912,12 +3918,12 @@
     },
     {
       "id": "lancamento_remessa",
-      "itens": 203,
-      "execucoes": 31,
-      "minutos": 270.7,
+      "itens": 234,
+      "execucoes": 32,
+      "minutos": 312.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-04T14:22:47-03:00",
-      "ultima_quantidade": 7,
+      "ultima_execucao": "2026-12-12T09:33:10-03:00",
+      "ultima_quantidade": 31,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
@@ -3946,7 +3952,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 1192.3
+      "minutos": 1233.7
     }
   ],
   "programadas": []

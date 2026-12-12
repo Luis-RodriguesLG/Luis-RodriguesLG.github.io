@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T14:00:40-03:00",
+  "atualizado_em": "2026-12-12T09:33:20-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -926,19 +926,25 @@
       "fim": "2026-12-13",
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
-      "itens_processados": 91,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **28** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **91** notas confirmadas",
+      "itens_processados": 122,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **28** execuções\n\n• Lançamento de Remessa: **1** execução · **31** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **91** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 33,
-      "itens": 119,
+      "execucoes": 34,
+      "itens": 150,
       "fluxos": 28,
-      "robos": 5,
+      "robos": 6,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 28,
           "itens": 28
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 1,
+          "itens": 31
         },
         {
           "id": "suframa_confirmacao",
@@ -1897,19 +1903,25 @@
       "fim": "2026-12-13",
       "completa": false,
       "periodo": "07/12 a 13/12/2026",
-      "itens_processados": 91,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **28** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **91** notas confirmadas",
+      "itens_processados": 122,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **28** execuções\n\n• Lançamento de Remessa: **1** execução · **31** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **91** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 33,
-      "itens": 119,
+      "execucoes": 34,
+      "itens": 150,
       "fluxos": 28,
-      "robos": 5,
+      "robos": 6,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 28,
           "itens": 28
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 1,
+          "itens": 31
         },
         {
           "id": "suframa_confirmacao",
