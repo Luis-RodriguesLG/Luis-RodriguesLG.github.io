@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T11:47:04-03:00",
+  "atualizado_em": "2026-12-14T07:47:50-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -924,7 +924,7 @@
     "2026-12-07": {
       "inicio": "2026-12-07",
       "fim": "2026-12-13",
-      "completa": false,
+      "completa": true,
       "periodo": "07/12 a 13/12/2026",
       "itens_processados": 122,
       "detalhe_texto": "• Fluxos automatizados (Power Automate): **30** execuções\n\n• Lançamento de Remessa: **1** execução · **31** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **91** notas confirmadas",
@@ -973,6 +973,33 @@
         {
           "nome": "Relatório de Manifestação",
           "execucoes": 4
+        }
+      ]
+    },
+    "2026-12-14": {
+      "inicio": "2026-12-14",
+      "fim": "2026-12-20",
+      "completa": false,
+      "periodo": "14/12 a 20/12/2026",
+      "itens_processados": 0,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **1** execução",
+      "inclui_estimativas": false,
+      "execucoes": 1,
+      "itens": 1,
+      "fluxos": 1,
+      "robos": 0,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 1,
+          "itens": 1
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 1
         }
       ]
     }
@@ -1901,7 +1928,7 @@
     {
       "inicio": "2026-12-07",
       "fim": "2026-12-13",
-      "completa": false,
+      "completa": true,
       "periodo": "07/12 a 13/12/2026",
       "itens_processados": 122,
       "detalhe_texto": "• Fluxos automatizados (Power Automate): **30** execuções\n\n• Lançamento de Remessa: **1** execução · **31** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **91** notas confirmadas",
@@ -1950,6 +1977,33 @@
         {
           "nome": "Relatório de Manifestação",
           "execucoes": 4
+        }
+      ]
+    },
+    {
+      "inicio": "2026-12-14",
+      "fim": "2026-12-20",
+      "completa": false,
+      "periodo": "14/12 a 20/12/2026",
+      "itens_processados": 0,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **1** execução",
+      "inclui_estimativas": false,
+      "execucoes": 1,
+      "itens": 1,
+      "fluxos": 1,
+      "robos": 0,
+      "por_automacao": [
+        {
+          "id": "fluxos_automatizados",
+          "nome": "Fluxos automatizados (Power Automate)",
+          "execucoes": 1,
+          "itens": 1
+        }
+      ],
+      "por_fluxo": [
+        {
+          "nome": "Captura de Dados do Teams (SCI e Transitória)",
+          "execucoes": 1
         }
       ]
     }
