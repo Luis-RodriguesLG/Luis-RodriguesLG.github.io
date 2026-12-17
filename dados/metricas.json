@@ -3962,13 +3962,29 @@
       "minutos": 0,
       "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-17T09:42:56-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Relatório de Manifestação",
+      "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-17T09:42:56-03:00",
+      "quantidade": 1,
+      "minutos": 0.5,
+      "fluxo": "Alerta no Teams",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-17T08:39:59-03:00",
-  "total_minutos": 11284.5,
-  "itens": 3431,
-  "execucoes": 561,
+  "atualizado_em": "2026-12-17T09:43:08-03:00",
+  "total_minutos": 11286.0,
+  "itens": 3433,
+  "execucoes": 563,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4054,11 +4070,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 349,
-      "execucoes": 349,
-      "minutos": 418.5,
+      "itens": 351,
+      "execucoes": 351,
+      "minutos": 420.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-17T08:39:43-03:00",
+      "ultima_execucao": "2026-12-17T09:42:56-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -4066,16 +4082,16 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-08-17",
-          "execucoes": 83,
-          "minutos_total": 83.0
+          "execucoes": 84,
+          "minutos_total": 84.0
         },
         {
           "nome": "Alerta no Teams",
           "minutos": 0.5,
           "freq": "dias úteis · Teams",
           "inicio": "2026-09-28",
-          "execucoes": 55,
-          "minutos_total": 27.5,
+          "execucoes": 56,
+          "minutos_total": 28.0,
           "grupo": "Relatório de Manifestação"
         },
         {
@@ -4162,7 +4178,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 1601.2
+      "minutos": 1602.7
     }
   ],
   "programadas": []
