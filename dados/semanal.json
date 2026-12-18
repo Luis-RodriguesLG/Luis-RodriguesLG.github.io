@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T14:00:51-03:00",
+  "atualizado_em": "2026-12-18T14:25:05-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -982,18 +982,18 @@
       "completa": false,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 115,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **31** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **32** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 36,
-      "itens": 146,
-      "fluxos": 31,
+      "execucoes": 37,
+      "itens": 147,
+      "fluxos": 32,
       "robos": 5,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 31,
-          "itens": 31
+          "execucoes": 32,
+          "itens": 32
         },
         {
           "id": "suframa_confirmacao",
@@ -1009,7 +1009,7 @@
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 12
+          "execucoes": 13
         },
         {
           "nome": "Confirmações SIMNAC",
@@ -2008,18 +2008,18 @@
       "completa": false,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 115,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **31** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **32** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 36,
-      "itens": 146,
-      "fluxos": 31,
+      "execucoes": 37,
+      "itens": 147,
+      "fluxos": 32,
       "robos": 5,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 31,
-          "itens": 31
+          "execucoes": 32,
+          "itens": 32
         },
         {
           "id": "suframa_confirmacao",
@@ -2035,7 +2035,7 @@
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 12
+          "execucoes": 13
         },
         {
           "nome": "Confirmações SIMNAC",
