@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T14:25:05-03:00",
+  "atualizado_em": "2026-12-19T11:47:04-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -982,18 +982,18 @@
       "completa": false,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 115,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **32** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **33** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 37,
-      "itens": 147,
-      "fluxos": 32,
+      "execucoes": 38,
+      "itens": 148,
+      "fluxos": 33,
       "robos": 5,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 32,
-          "itens": 32
+          "execucoes": 33,
+          "itens": 33
         },
         {
           "id": "suframa_confirmacao",
@@ -1017,7 +1017,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 5
+          "execucoes": 6
         },
         {
           "nome": "Relatório de Manifestação",
@@ -2008,18 +2008,18 @@
       "completa": false,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 115,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **32** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **33** execuções\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 37,
-      "itens": 147,
-      "fluxos": 32,
+      "execucoes": 38,
+      "itens": 148,
+      "fluxos": 33,
       "robos": 5,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 32,
-          "itens": 32
+          "execucoes": 33,
+          "itens": 33
         },
         {
           "id": "suframa_confirmacao",
@@ -2043,7 +2043,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 5
+          "execucoes": 6
         },
         {
           "nome": "Relatório de Manifestação",
