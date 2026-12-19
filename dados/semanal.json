@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T12:45:26-03:00",
+  "atualizado_em": "2026-12-19T12:57:04-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -981,13 +981,13 @@
       "fim": "2026-12-20",
       "completa": false,
       "periodo": "14/12 a 20/12/2026",
-      "itens_processados": 121,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de Remessa: **1** execução · **6** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "itens_processados": 133,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de Remessa: **2** execuções · **18** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 39,
-      "itens": 154,
+      "execucoes": 40,
+      "itens": 166,
       "fluxos": 33,
-      "robos": 6,
+      "robos": 7,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -998,8 +998,8 @@
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 1,
-          "itens": 6
+          "execucoes": 2,
+          "itens": 18
         },
         {
           "id": "suframa_confirmacao",
@@ -2013,13 +2013,13 @@
       "fim": "2026-12-20",
       "completa": false,
       "periodo": "14/12 a 20/12/2026",
-      "itens_processados": 121,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de Remessa: **1** execução · **6** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "itens_processados": 133,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de Remessa: **2** execuções · **18** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 39,
-      "itens": 154,
+      "execucoes": 40,
+      "itens": 166,
       "fluxos": 33,
-      "robos": 6,
+      "robos": 7,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -2030,8 +2030,8 @@
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 1,
-          "itens": 6
+          "execucoes": 2,
+          "itens": 18
         },
         {
           "id": "suframa_confirmacao",
