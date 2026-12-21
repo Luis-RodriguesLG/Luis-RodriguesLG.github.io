@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T16:38:48-03:00",
+  "atualizado_em": "2026-12-21T16:41:38-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -659,7 +659,7 @@
       "completa": true,
       "periodo": "09/11 a 15/11/2026",
       "itens_processados": 299,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de Armazém: **4** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **4** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
       "inclui_estimativas": false,
       "execucoes": 39,
       "itens": 323,
@@ -674,7 +674,7 @@
         },
         {
           "id": "lancamento_armazem",
-          "nome": "Lançamento de Armazém",
+          "nome": "Lançamento de retorno de Armazém",
           "execucoes": 4,
           "itens": 69
         },
@@ -726,7 +726,7 @@
       "completa": true,
       "periodo": "16/11 a 22/11/2026",
       "itens_processados": 757,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de Armazém: **17** execuções · **445** execuções\n\n• Lançamento de Remessa: **20** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de retorno de Armazém: **17** execuções · **445** execuções\n\n• Lançamento de Remessa: **20** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
       "inclui_estimativas": false,
       "execucoes": 85,
       "itens": 791,
@@ -741,7 +741,7 @@
         },
         {
           "id": "lancamento_armazem",
-          "nome": "Lançamento de Armazém",
+          "nome": "Lançamento de retorno de Armazém",
           "execucoes": 17,
           "itens": 445
         },
@@ -1037,7 +1037,7 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 122,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Lançamento de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
       "inclui_estimativas": false,
       "execucoes": 10,
       "itens": 130,
@@ -1052,7 +1052,7 @@
         },
         {
           "id": "lancamento_armazem",
-          "nome": "Lançamento de Armazém",
+          "nome": "Lançamento de retorno de Armazém",
           "execucoes": 1,
           "itens": 99
         },
@@ -1746,7 +1746,7 @@
       "completa": true,
       "periodo": "09/11 a 15/11/2026",
       "itens_processados": 299,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de Armazém: **4** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **4** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
       "inclui_estimativas": false,
       "execucoes": 39,
       "itens": 323,
@@ -1761,7 +1761,7 @@
         },
         {
           "id": "lancamento_armazem",
-          "nome": "Lançamento de Armazém",
+          "nome": "Lançamento de retorno de Armazém",
           "execucoes": 4,
           "itens": 69
         },
@@ -1813,7 +1813,7 @@
       "completa": true,
       "periodo": "16/11 a 22/11/2026",
       "itens_processados": 757,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de Armazém: **17** execuções · **445** execuções\n\n• Lançamento de Remessa: **20** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de retorno de Armazém: **17** execuções · **445** execuções\n\n• Lançamento de Remessa: **20** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
       "inclui_estimativas": false,
       "execucoes": 85,
       "itens": 791,
@@ -1828,7 +1828,7 @@
         },
         {
           "id": "lancamento_armazem",
-          "nome": "Lançamento de Armazém",
+          "nome": "Lançamento de retorno de Armazém",
           "execucoes": 17,
           "itens": 445
         },
@@ -2124,7 +2124,7 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 122,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Lançamento de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
       "inclui_estimativas": false,
       "execucoes": 10,
       "itens": 130,
@@ -2139,7 +2139,7 @@
         },
         {
           "id": "lancamento_armazem",
-          "nome": "Lançamento de Armazém",
+          "nome": "Lançamento de retorno de Armazém",
           "execucoes": 1,
           "itens": 99
         },

@@ -4161,7 +4161,7 @@
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-21T16:38:48-03:00",
+  "atualizado_em": "2026-12-21T16:41:38-03:00",
   "total_minutos": 11873.0,
   "itens": 3637,
   "execucoes": 587,
@@ -4228,7 +4228,7 @@
       "nota_tempo": null,
       "estimado": false,
       "script": "lancamento_armazem.py",
-      "nome": "Lançamento de Armazém",
+      "nome": "Lançamento de retorno de Armazém",
       "unidade": "execuções",
       "minutos_por_item": 2
     },
