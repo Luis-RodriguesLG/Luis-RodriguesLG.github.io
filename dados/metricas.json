@@ -4082,13 +4082,21 @@
       "minutos": 3,
       "fluxo": "Extração de dados (Power BI)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-21T08:20:29-03:00",
+      "quantidade": 1,
+      "minutos": 0,
+      "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-20T11:47:15-03:00",
+  "atualizado_em": "2026-12-21T08:20:45-03:00",
   "total_minutos": 11554.5,
-  "itens": 3507,
-  "execucoes": 577,
+  "itens": 3508,
+  "execucoes": 578,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4174,11 +4182,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 361,
-      "execucoes": 361,
+      "itens": 362,
+      "execucoes": 362,
       "minutos": 434.5,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-20T11:46:59-03:00",
+      "ultima_execucao": "2026-12-21T08:20:29-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -4235,7 +4243,7 @@
           "minutos": 0,
           "freq": "a cada atualização · Teams e SharePoint",
           "inicio": "2026-10-22",
-          "execucoes": 74,
+          "execucoes": 75,
           "minutos_total": 0.0
         }
       ],

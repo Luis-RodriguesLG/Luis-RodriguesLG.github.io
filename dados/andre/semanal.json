@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T11:47:15-03:00",
+  "atualizado_em": "2026-12-21T08:20:45-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -70,7 +70,7 @@
     "2026-12-14": {
       "inicio": "2026-12-14",
       "fim": "2026-12-20",
-      "completa": false,
+      "completa": true,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 7,
       "detalhe_texto": "• Conciliação APB (Contas a Pagar): **7** execuções · **7** processos",
@@ -160,7 +160,7 @@
     {
       "inicio": "2026-12-14",
       "fim": "2026-12-20",
-      "completa": false,
+      "completa": true,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 7,
       "detalhe_texto": "• Conciliação APB (Contas a Pagar): **7** execuções · **7** processos",
