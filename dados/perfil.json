@@ -120,7 +120,7 @@
   },
   {
    "automacao": "lancamento_armazem",
-   "titulo": "Lançamento de Armazém",
+   "titulo": "Lançamento de retorno de Armazém",
    "departamento": "Recebimento Fiscal",
    "descricao": "Incluir descrição do processo",
    "tags": [
