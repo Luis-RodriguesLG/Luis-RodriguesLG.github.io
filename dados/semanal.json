@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T15:50:55-03:00",
+  "atualizado_em": "2026-12-21T16:20:58-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1036,19 +1036,25 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 23,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
+      "itens_processados": 122,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Lançamento de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 9,
-      "itens": 31,
+      "execucoes": 10,
+      "itens": 130,
       "fluxos": 8,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 8,
           "itens": 8
+        },
+        {
+          "id": "lancamento_armazem",
+          "nome": "Lançamento de Armazém",
+          "execucoes": 1,
+          "itens": 99
         },
         {
           "id": "suframa_confirmacao",
@@ -2117,19 +2123,25 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 23,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
+      "itens_processados": 122,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **8** execuções\n\n• Lançamento de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 9,
-      "itens": 31,
+      "execucoes": 10,
+      "itens": 130,
       "fluxos": 8,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 8,
           "itens": 8
+        },
+        {
+          "id": "lancamento_armazem",
+          "nome": "Lançamento de Armazém",
+          "execucoes": 1,
+          "itens": 99
         },
         {
           "id": "suframa_confirmacao",
