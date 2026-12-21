@@ -231,13 +231,19 @@
       "minutos": 0,
       "quantidade_conciliacoes": 9,
       "quantidade_lancamentos": 18
+    },
+    {
+      "automacao": "saida_f51",
+      "data_hora": "2026-12-21T16:36:27-03:00",
+      "quantidade": 2,
+      "minutos": 0
     }
   ],
   "inicio_periodo": "2026-11-24",
-  "atualizado_em": "2026-12-21T16:20:58-03:00",
+  "atualizado_em": "2026-12-21T16:36:46-03:00",
   "total_minutos": 0.0,
-  "itens": 29,
-  "execucoes": 29,
+  "itens": 31,
+  "execucoes": 30,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -255,6 +261,22 @@
       "script": "conciliacao_apb.py",
       "nome": "Conciliação APB (Contas a Pagar)",
       "unidade": "processos",
+      "minutos_por_item": 0
+    },
+    {
+      "id": "saida_f51",
+      "itens": 2,
+      "execucoes": 1,
+      "minutos": 0.0,
+      "sem_estimativa": false,
+      "ultima_execucao": "2026-12-21T16:36:27-03:00",
+      "ultima_quantidade": 2,
+      "fluxos": [],
+      "nota_tempo": null,
+      "estimado": false,
+      "script": "saida_f51.py",
+      "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
+      "unidade": "documentos",
       "minutos_por_item": 0
     }
   ],

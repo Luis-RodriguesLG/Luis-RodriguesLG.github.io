@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T16:20:58-03:00",
+  "atualizado_em": "2026-12-21T16:36:46-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -85,6 +85,28 @@
           "nome": "Conciliação APB (Contas a Pagar)",
           "execucoes": 7,
           "itens": 7
+        }
+      ],
+      "por_fluxo": []
+    },
+    "2026-12-21": {
+      "inicio": "2026-12-21",
+      "fim": "2026-12-27",
+      "completa": false,
+      "periodo": "21/12 a 27/12/2026",
+      "itens_processados": 2,
+      "detalhe_texto": "• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
+      "inclui_estimativas": false,
+      "execucoes": 1,
+      "itens": 2,
+      "fluxos": 0,
+      "robos": 1,
+      "por_automacao": [
+        {
+          "id": "saida_f51",
+          "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
+          "execucoes": 1,
+          "itens": 2
         }
       ],
       "por_fluxo": []
@@ -175,6 +197,28 @@
           "nome": "Conciliação APB (Contas a Pagar)",
           "execucoes": 7,
           "itens": 7
+        }
+      ],
+      "por_fluxo": []
+    },
+    {
+      "inicio": "2026-12-21",
+      "fim": "2026-12-27",
+      "completa": false,
+      "periodo": "21/12 a 27/12/2026",
+      "itens_processados": 2,
+      "detalhe_texto": "• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
+      "inclui_estimativas": false,
+      "execucoes": 1,
+      "itens": 2,
+      "fluxos": 0,
+      "robos": 1,
+      "por_automacao": [
+        {
+          "id": "saida_f51",
+          "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
+          "execucoes": 1,
+          "itens": 2
         }
       ],
       "por_fluxo": []
