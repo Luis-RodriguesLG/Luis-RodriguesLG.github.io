@@ -237,13 +237,19 @@
       "data_hora": "2026-12-21T16:36:27-03:00",
       "quantidade": 2,
       "minutos": 0
+    },
+    {
+      "automacao": "estorno_fbra",
+      "data_hora": "2026-12-22T09:26:16-03:00",
+      "quantidade": 1,
+      "minutos": 0
     }
   ],
   "inicio_periodo": "2026-11-24",
-  "atualizado_em": "2026-12-22T08:38:49-03:00",
+  "atualizado_em": "2026-12-22T09:26:36-03:00",
   "total_minutos": 0.0,
-  "itens": 31,
-  "execucoes": 30,
+  "itens": 32,
+  "execucoes": 31,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -276,6 +282,22 @@
       "estimado": false,
       "script": "saida_f51.py",
       "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
+      "unidade": "documentos",
+      "minutos_por_item": 0
+    },
+    {
+      "id": "estorno_fbra",
+      "itens": 1,
+      "execucoes": 1,
+      "minutos": 0.0,
+      "sem_estimativa": false,
+      "ultima_execucao": "2026-12-22T09:26:16-03:00",
+      "ultima_quantidade": 1,
+      "fluxos": [],
+      "nota_tempo": null,
+      "estimado": false,
+      "script": "estorno_fbra.py",
+      "nome": "RPA ESTORNOS - FBRA",
       "unidade": "documentos",
       "minutos_por_item": 0
     }

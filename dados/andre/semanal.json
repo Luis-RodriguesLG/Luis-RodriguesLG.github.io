@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T08:38:49-03:00",
+  "atualizado_em": "2026-12-22T09:26:36-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -94,14 +94,20 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 2,
-      "detalhe_texto": "• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
+      "itens_processados": 3,
+      "detalhe_texto": "• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
       "inclui_estimativas": false,
-      "execucoes": 1,
-      "itens": 2,
+      "execucoes": 2,
+      "itens": 3,
       "fluxos": 0,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
+        {
+          "id": "estorno_fbra",
+          "nome": "RPA ESTORNOS - FBRA",
+          "execucoes": 1,
+          "itens": 1
+        },
         {
           "id": "saida_f51",
           "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
@@ -206,14 +212,20 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 2,
-      "detalhe_texto": "• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
+      "itens_processados": 3,
+      "detalhe_texto": "• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
       "inclui_estimativas": false,
-      "execucoes": 1,
-      "itens": 2,
+      "execucoes": 2,
+      "itens": 3,
       "fluxos": 0,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
+        {
+          "id": "estorno_fbra",
+          "nome": "RPA ESTORNOS - FBRA",
+          "execucoes": 1,
+          "itens": 1
+        },
         {
           "id": "saida_f51",
           "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
