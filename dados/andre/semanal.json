@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T10:20:55-03:00",
+  "atualizado_em": "2026-12-22T10:31:05-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -94,19 +94,19 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 4,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **1** execução · **1** processos\n\n• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
+      "itens_processados": 5,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **2** execuções · **2** processos\n\n• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
       "inclui_estimativas": false,
-      "execucoes": 3,
-      "itens": 4,
+      "execucoes": 4,
+      "itens": 5,
       "fluxos": 0,
-      "robos": 3,
+      "robos": 4,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
           "nome": "Conciliação APB (Contas a Pagar)",
-          "execucoes": 1,
-          "itens": 1
+          "execucoes": 2,
+          "itens": 2
         },
         {
           "id": "estorno_fbra",
@@ -218,19 +218,19 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 4,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **1** execução · **1** processos\n\n• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
+      "itens_processados": 5,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **2** execuções · **2** processos\n\n• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **2** documentos",
       "inclui_estimativas": false,
-      "execucoes": 3,
-      "itens": 4,
+      "execucoes": 4,
+      "itens": 5,
       "fluxos": 0,
-      "robos": 3,
+      "robos": 4,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
           "nome": "Conciliação APB (Contas a Pagar)",
-          "execucoes": 1,
-          "itens": 1
+          "execucoes": 2,
+          "itens": 2
         },
         {
           "id": "estorno_fbra",
