@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T10:32:04-03:00",
+  "atualizado_em": "2026-12-22T11:47:04-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1037,18 +1037,18 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 122,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **12** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 14,
-      "itens": 134,
-      "fluxos": 12,
+      "execucoes": 15,
+      "itens": 135,
+      "fluxos": 13,
       "robos": 2,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 12,
-          "itens": 12
+          "execucoes": 13,
+          "itens": 13
         },
         {
           "id": "lancamento_armazem",
@@ -1078,7 +1078,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 1
+          "execucoes": 2
         },
         {
           "nome": "Relatório de Manifestação",
@@ -2124,18 +2124,18 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 122,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **12** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **23** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 14,
-      "itens": 134,
-      "fluxos": 12,
+      "execucoes": 15,
+      "itens": 135,
+      "fluxos": 13,
       "robos": 2,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 12,
-          "itens": 12
+          "execucoes": 13,
+          "itens": 13
         },
         {
           "id": "lancamento_armazem",
@@ -2165,7 +2165,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 1
+          "execucoes": 2
         },
         {
           "nome": "Relatório de Manifestação",
