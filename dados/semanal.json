@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T13:38:29-03:00",
+  "atualizado_em": "2026-12-22T13:43:16-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1037,18 +1037,18 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 124,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **14** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 16,
-      "itens": 137,
-      "fluxos": 13,
+      "execucoes": 17,
+      "itens": 138,
+      "fluxos": 14,
       "robos": 3,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 13,
-          "itens": 13
+          "execucoes": 14,
+          "itens": 14
         },
         {
           "id": "lancamento_armazem",
@@ -1074,7 +1074,7 @@
         },
         {
           "nome": "Confirmações SIMNAC",
-          "execucoes": 1
+          "execucoes": 2
         },
         {
           "nome": "Extração de dados (Power BI)",
@@ -2124,18 +2124,18 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 124,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **14** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 16,
-      "itens": 137,
-      "fluxos": 13,
+      "execucoes": 17,
+      "itens": 138,
+      "fluxos": 14,
       "robos": 3,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 13,
-          "itens": 13
+          "execucoes": 14,
+          "itens": 14
         },
         {
           "id": "lancamento_armazem",
@@ -2161,7 +2161,7 @@
         },
         {
           "nome": "Confirmações SIMNAC",
-          "execucoes": 1
+          "execucoes": 2
         },
         {
           "nome": "Extração de dados (Power BI)",
