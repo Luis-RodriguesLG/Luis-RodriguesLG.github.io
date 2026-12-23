@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T14:19:59-03:00",
+  "atualizado_em": "2026-12-23T15:32:44-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1037,11 +1037,11 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2939,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **23** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 33,
-      "itens": 2962,
-      "fluxos": 23,
+      "execucoes": 34,
+      "itens": 2963,
+      "fluxos": 24,
       "robos": 10,
       "por_automacao": [
         {
@@ -1053,8 +1053,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 23,
-          "itens": 23
+          "execucoes": 24,
+          "itens": 24
         },
         {
           "id": "lancamento_armazem",
@@ -1088,7 +1088,7 @@
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 10
+          "execucoes": 11
         },
         {
           "nome": "Confirmações SIMNAC",
@@ -2142,11 +2142,11 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2939,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **23** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 33,
-      "itens": 2962,
-      "fluxos": 23,
+      "execucoes": 34,
+      "itens": 2963,
+      "fluxos": 24,
       "robos": 10,
       "por_automacao": [
         {
@@ -2158,8 +2158,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 23,
-          "itens": 23
+          "execucoes": 24,
+          "itens": 24
         },
         {
           "id": "lancamento_armazem",
@@ -2193,7 +2193,7 @@
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 10
+          "execucoes": 11
         },
         {
           "nome": "Confirmações SIMNAC",
