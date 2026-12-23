@@ -4280,13 +4280,19 @@
       "minutos": 1,
       "fluxo": "Confirmações SIMNAC",
       "real": true
+    },
+    {
+      "automacao": "lancamento_ipi",
+      "data_hora": "2026-12-23T13:49:40-03:00",
+      "quantidade": 1,
+      "minutos": 3
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-23T13:48:58-03:00",
-  "total_minutos": 11910.0,
-  "itens": 6413,
-  "execucoes": 603,
+  "atualizado_em": "2026-12-23T13:49:58-03:00",
+  "total_minutos": 11913.0,
+  "itens": 6414,
+  "execucoes": 604,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4308,12 +4314,12 @@
     },
     {
       "id": "lancamento_ipi",
-      "itens": 818,
-      "execucoes": 27,
-      "minutos": 2454.0,
+      "itens": 819,
+      "execucoes": 28,
+      "minutos": 2457.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-11-27T18:36:00-03:00",
-      "ultima_quantidade": 93,
+      "ultima_execucao": "2026-12-23T13:49:40-03:00",
+      "ultima_quantidade": 1,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": true,
@@ -4496,7 +4502,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 2226.7
+      "minutos": 2229.7
     }
   ],
   "programadas": []
