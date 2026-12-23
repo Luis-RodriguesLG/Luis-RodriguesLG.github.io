@@ -4214,6 +4214,12 @@
       "real": true
     },
     {
+      "automacao": "analise_nf_sem_cte",
+      "data_hora": "2026-12-22T19:25:00-03:00",
+      "quantidade": 2749,
+      "minutos": 0
+    },
+    {
       "automacao": "lancamento_remessa",
       "data_hora": "2026-12-22T21:01:15-03:00",
       "quantidade": 12,
@@ -4261,10 +4267,10 @@
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-23T10:01:50-03:00",
+  "atualizado_em": "2026-12-23T10:16:22-03:00",
   "total_minutos": 11906.0,
-  "itens": 3662,
-  "execucoes": 600,
+  "itens": 6411,
+  "execucoes": 601,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4437,6 +4443,22 @@
       "nome": "Lançamento de Remessa",
       "unidade": "remessas",
       "minutos_por_item": 1.3333
+    },
+    {
+      "id": "analise_nf_sem_cte",
+      "itens": 2749,
+      "execucoes": 1,
+      "minutos": 0.0,
+      "sem_estimativa": true,
+      "ultima_execucao": "2026-12-22T19:25:00-03:00",
+      "ultima_quantidade": 2749,
+      "fluxos": [],
+      "nota_tempo": null,
+      "estimado": false,
+      "script": "analise_nf_sem_cte.py",
+      "nome": "Análise de NF sem CTE - MANAUS",
+      "unidade": "chaves conferidas",
+      "minutos_por_item": null
     }
   ],
   "por_mes": [

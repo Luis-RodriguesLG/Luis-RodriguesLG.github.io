@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T10:01:50-03:00",
+  "atualizado_em": "2026-12-23T10:16:22-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1036,14 +1036,20 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 136,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **19** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "itens_processados": 2885,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **19** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 23,
-      "itens": 155,
+      "execucoes": 24,
+      "itens": 2904,
       "fluxos": 19,
-      "robos": 4,
+      "robos": 5,
       "por_automacao": [
+        {
+          "id": "analise_nf_sem_cte",
+          "nome": "Análise de NF sem CTE - MANAUS",
+          "execucoes": 1,
+          "itens": 2749
+        },
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
@@ -2129,14 +2135,20 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 136,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **19** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "itens_processados": 2885,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **19** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 23,
-      "itens": 155,
+      "execucoes": 24,
+      "itens": 2904,
       "fluxos": 19,
-      "robos": 4,
+      "robos": 5,
       "por_automacao": [
+        {
+          "id": "analise_nf_sem_cte",
+          "nome": "Análise de NF sem CTE - MANAUS",
+          "execucoes": 1,
+          "itens": 2749
+        },
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
