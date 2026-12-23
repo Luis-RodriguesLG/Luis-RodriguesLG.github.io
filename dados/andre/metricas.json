@@ -291,23 +291,31 @@
       "minutos": 0,
       "quantidade_conciliacoes": 5,
       "quantidade_lancamentos": 12
+    },
+    {
+      "automacao": "conciliacao_apb",
+      "data_hora": "2026-12-23T08:42:53-03:00",
+      "quantidade": 1,
+      "minutos": 0,
+      "quantidade_conciliacoes": 12,
+      "quantidade_lancamentos": 28
     }
   ],
   "inicio_periodo": "2026-11-24",
-  "atualizado_em": "2026-12-23T08:41:48-03:00",
+  "atualizado_em": "2026-12-23T08:43:09-03:00",
   "total_minutos": 0.0,
-  "itens": 45,
-  "execucoes": 38,
+  "itens": 46,
+  "execucoes": 39,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
     {
       "id": "conciliacao_apb",
-      "itens": 32,
-      "execucoes": 32,
+      "itens": 33,
+      "execucoes": 33,
       "minutos": 0.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-23T08:40:46-03:00",
+      "ultima_execucao": "2026-12-23T08:42:53-03:00",
       "ultima_quantidade": 1,
       "fluxos": [],
       "nota_tempo": null,
