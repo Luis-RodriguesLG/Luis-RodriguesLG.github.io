@@ -4272,13 +4272,21 @@
       "minutos": 3,
       "fluxo": "Extração de dados (Power BI)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-23T13:48:38-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Confirmações SIMNAC",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-23T11:47:04-03:00",
-  "total_minutos": 11909.0,
-  "itens": 6412,
-  "execucoes": 602,
+  "atualizado_em": "2026-12-23T13:48:58-03:00",
+  "total_minutos": 11910.0,
+  "itens": 6413,
+  "execucoes": 603,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4364,11 +4372,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 381,
-      "execucoes": 381,
-      "minutos": 450.0,
+      "itens": 382,
+      "execucoes": 382,
+      "minutos": 451.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-23T11:46:45-03:00",
+      "ultima_execucao": "2026-12-23T13:48:38-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -4409,8 +4417,8 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-09-30",
-          "execucoes": 57,
-          "minutos_total": 57.0
+          "execucoes": 58,
+          "minutos_total": 58.0
         },
         {
           "nome": "Atualização de bases",
@@ -4488,7 +4496,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 2225.7
+      "minutos": 2226.7
     }
   ],
   "programadas": []

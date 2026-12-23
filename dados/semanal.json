@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T11:47:04-03:00",
+  "atualizado_em": "2026-12-23T13:48:58-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1037,11 +1037,11 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2885,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **20** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **21** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 25,
-      "itens": 2905,
-      "fluxos": 20,
+      "execucoes": 26,
+      "itens": 2906,
+      "fluxos": 21,
       "robos": 5,
       "por_automacao": [
         {
@@ -1053,8 +1053,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 20,
-          "itens": 20
+          "execucoes": 21,
+          "itens": 21
         },
         {
           "id": "lancamento_armazem",
@@ -1086,7 +1086,7 @@
         },
         {
           "nome": "Confirmações SIMNAC",
-          "execucoes": 2
+          "execucoes": 3
         },
         {
           "nome": "Extração de dados (Power BI)",
@@ -2136,11 +2136,11 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2885,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **20** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **21** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 25,
-      "itens": 2905,
-      "fluxos": 20,
+      "execucoes": 26,
+      "itens": 2906,
+      "fluxos": 21,
       "robos": 5,
       "por_automacao": [
         {
@@ -2152,8 +2152,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 20,
-          "itens": 20
+          "execucoes": 21,
+          "itens": 21
         },
         {
           "id": "lancamento_armazem",
@@ -2185,7 +2185,7 @@
         },
         {
           "nome": "Confirmações SIMNAC",
-          "execucoes": 2
+          "execucoes": 3
         },
         {
           "nome": "Extração de dados (Power BI)",
