@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T08:55:42-03:00",
+  "atualizado_em": "2026-12-23T09:43:16-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1037,18 +1037,18 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 136,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **19** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 21,
-      "itens": 153,
-      "fluxos": 17,
+      "execucoes": 23,
+      "itens": 155,
+      "fluxos": 19,
       "robos": 4,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 17,
-          "itens": 17
+          "execucoes": 19,
+          "itens": 19
         },
         {
           "id": "lancamento_armazem",
@@ -1072,7 +1072,7 @@
       "por_fluxo": [
         {
           "nome": "Alerta no Teams",
-          "execucoes": 2
+          "execucoes": 3
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
@@ -1088,7 +1088,7 @@
         },
         {
           "nome": "Relatório de Manifestação",
-          "execucoes": 2
+          "execucoes": 3
         }
       ]
     }
@@ -2130,18 +2130,18 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 136,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **17** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **19** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 21,
-      "itens": 153,
-      "fluxos": 17,
+      "execucoes": 23,
+      "itens": 155,
+      "fluxos": 19,
       "robos": 4,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 17,
-          "itens": 17
+          "execucoes": 19,
+          "itens": 19
         },
         {
           "id": "lancamento_armazem",
@@ -2165,7 +2165,7 @@
       "por_fluxo": [
         {
           "nome": "Alerta no Teams",
-          "execucoes": 2
+          "execucoes": 3
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
@@ -2181,7 +2181,7 @@
         },
         {
           "nome": "Relatório de Manifestação",
-          "execucoes": 2
+          "execucoes": 3
         }
       ]
     }
