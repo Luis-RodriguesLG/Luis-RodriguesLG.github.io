@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T15:54:54-03:00",
+  "atualizado_em": "2026-12-22T21:01:31-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1036,13 +1036,13 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 124,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **14** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "itens_processados": 136,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **14** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 17,
-      "itens": 138,
+      "execucoes": 18,
+      "itens": 150,
       "fluxos": 14,
-      "robos": 3,
+      "robos": 4,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -1055,6 +1055,12 @@
           "nome": "Lançamento de retorno de Armazém",
           "execucoes": 1,
           "itens": 99
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 1,
+          "itens": 12
         },
         {
           "id": "suframa_confirmacao",
@@ -2123,13 +2129,13 @@
       "fim": "2026-12-27",
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
-      "itens_processados": 124,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **14** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
+      "itens_processados": 136,
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **14** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Remessa: **1** execução · **12** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 17,
-      "itens": 138,
+      "execucoes": 18,
+      "itens": 150,
       "fluxos": 14,
-      "robos": 3,
+      "robos": 4,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -2142,6 +2148,12 @@
           "nome": "Lançamento de retorno de Armazém",
           "execucoes": 1,
           "itens": 99
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 1,
+          "itens": 12
         },
         {
           "id": "suframa_confirmacao",
