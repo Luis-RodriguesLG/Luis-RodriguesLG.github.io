@@ -4334,13 +4334,19 @@
       "minutos": 0,
       "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
       "real": true
+    },
+    {
+      "automacao": "lancamento_remessa",
+      "data_hora": "2026-12-23T16:35:23-03:00",
+      "quantidade": 13,
+      "minutos": 17.33
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-23T15:32:44-03:00",
-  "total_minutos": 12173.0,
-  "itens": 6470,
-  "execucoes": 611,
+  "atualizado_em": "2026-12-23T16:35:39-03:00",
+  "total_minutos": 12190.3,
+  "itens": 6483,
+  "execucoes": 612,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4500,12 +4506,12 @@
     },
     {
       "id": "lancamento_remessa",
-      "itens": 264,
-      "execucoes": 35,
-      "minutos": 352.0,
+      "itens": 277,
+      "execucoes": 36,
+      "minutos": 369.3,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-22T21:01:15-03:00",
-      "ultima_quantidade": 12,
+      "ultima_execucao": "2026-12-23T16:35:23-03:00",
+      "ultima_quantidade": 13,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
@@ -4550,7 +4556,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 2489.7
+      "minutos": 2507.0
     }
   ],
   "programadas": []
