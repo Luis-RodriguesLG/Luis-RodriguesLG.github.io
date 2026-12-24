@@ -4364,13 +4364,19 @@
       "minutos": 0.5,
       "fluxo": "Alerta no Teams",
       "real": true
+    },
+    {
+      "automacao": "lancamento_remessa",
+      "data_hora": "2026-12-24T09:58:58-03:00",
+      "quantidade": 13,
+      "minutos": 17.33
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-24T09:43:28-03:00",
-  "total_minutos": 12191.8,
-  "itens": 6486,
-  "execucoes": 615,
+  "atualizado_em": "2026-12-24T09:59:13-03:00",
+  "total_minutos": 12209.2,
+  "itens": 6499,
+  "execucoes": 616,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4530,11 +4536,11 @@
     },
     {
       "id": "lancamento_remessa",
-      "itens": 277,
-      "execucoes": 36,
-      "minutos": 369.3,
+      "itens": 290,
+      "execucoes": 37,
+      "minutos": 386.7,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-23T16:35:23-03:00",
+      "ultima_execucao": "2026-12-24T09:58:58-03:00",
       "ultima_quantidade": 13,
       "fluxos": [],
       "nota_tempo": null,
@@ -4580,7 +4586,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 2508.5
+      "minutos": 2525.8
     }
   ],
   "programadas": []
