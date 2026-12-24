@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T10:52:44-03:00",
+  "atualizado_em": "2026-12-24T11:47:02-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1037,11 +1037,11 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2978,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **27** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **4** execuções · **51** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **28** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **4** execuções · **51** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 40,
-      "itens": 3005,
-      "fluxos": 27,
+      "execucoes": 41,
+      "itens": 3006,
+      "fluxos": 28,
       "robos": 13,
       "por_automacao": [
         {
@@ -1053,8 +1053,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 27,
-          "itens": 27
+          "execucoes": 28,
+          "itens": 28
         },
         {
           "id": "lancamento_armazem",
@@ -1096,7 +1096,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 3
+          "execucoes": 4
         },
         {
           "nome": "Relatório de Manifestação",
@@ -2142,11 +2142,11 @@
       "completa": false,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2978,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **27** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **4** execuções · **51** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **28** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **4** execuções · **51** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 40,
-      "itens": 3005,
-      "fluxos": 27,
+      "execucoes": 41,
+      "itens": 3006,
+      "fluxos": 28,
       "robos": 13,
       "por_automacao": [
         {
@@ -2158,8 +2158,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 27,
-          "itens": 27
+          "execucoes": 28,
+          "itens": 28
         },
         {
           "id": "lancamento_armazem",
@@ -2201,7 +2201,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 3
+          "execucoes": 4
         },
         {
           "nome": "Relatório de Manifestação",

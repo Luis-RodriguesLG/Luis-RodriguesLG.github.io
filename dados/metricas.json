@@ -4376,13 +4376,21 @@
       "data_hora": "2026-12-24T10:52:27-03:00",
       "quantidade": 13,
       "minutos": 17.33
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-24T11:46:44-03:00",
+      "quantidade": 1,
+      "minutos": 3,
+      "fluxo": "Extração de dados (Power BI)",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-24T10:52:44-03:00",
-  "total_minutos": 12226.5,
-  "itens": 6512,
-  "execucoes": 617,
+  "atualizado_em": "2026-12-24T11:47:02-03:00",
+  "total_minutos": 12229.5,
+  "itens": 6513,
+  "execucoes": 618,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4468,11 +4476,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 388,
-      "execucoes": 388,
-      "minutos": 453.5,
+      "itens": 389,
+      "execucoes": 389,
+      "minutos": 456.5,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-24T09:43:10-03:00",
+      "ultima_execucao": "2026-12-24T11:46:44-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -4497,8 +4505,8 @@
           "minutos": 3,
           "freq": "seg, qua e sex · extração de 4 relatórios",
           "inicio": "2026-09-07",
-          "execucoes": 79,
-          "minutos_total": 237.0
+          "execucoes": 80,
+          "minutos_total": 240.0
         },
         {
           "nome": "Intercompany semanal (APB e ACR)",
@@ -4592,7 +4600,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 2543.2
+      "minutos": 2546.2
     }
   ],
   "programadas": []
