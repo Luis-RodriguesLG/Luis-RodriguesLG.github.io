@@ -4396,13 +4396,29 @@
       "data_hora": "2026-12-24T12:25:32-03:00",
       "quantidade": 5,
       "minutos": 6.67
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-25T09:43:01-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Relatório de Manifestação",
+      "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2026-12-25T09:43:01-03:00",
+      "quantidade": 1,
+      "minutos": 0.5,
+      "fluxo": "Alerta no Teams",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-24T14:00:51-03:00",
-  "total_minutos": 12253.5,
-  "itens": 6531,
-  "execucoes": 620,
+  "atualizado_em": "2026-12-25T09:43:18-03:00",
+  "total_minutos": 12255.0,
+  "itens": 6533,
+  "execucoes": 622,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4488,11 +4504,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 389,
-      "execucoes": 389,
-      "minutos": 456.5,
+      "itens": 391,
+      "execucoes": 391,
+      "minutos": 458.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-24T11:46:44-03:00",
+      "ultima_execucao": "2026-12-25T09:43:01-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -4500,16 +4516,16 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-08-17",
-          "execucoes": 89,
-          "minutos_total": 89.0
+          "execucoes": 90,
+          "minutos_total": 90.0
         },
         {
           "nome": "Alerta no Teams",
           "minutos": 0.5,
           "freq": "dias úteis · Teams",
           "inicio": "2026-09-28",
-          "execucoes": 61,
-          "minutos_total": 30.5,
+          "execucoes": 62,
+          "minutos_total": 31.0,
           "grupo": "Relatório de Manifestação"
         },
         {
@@ -4612,7 +4628,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 2570.2
+      "minutos": 2571.7
     }
   ],
   "programadas": []
