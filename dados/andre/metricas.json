@@ -299,13 +299,19 @@
       "minutos": 0,
       "quantidade_conciliacoes": 12,
       "quantidade_lancamentos": 28
+    },
+    {
+      "automacao": "saida_f51",
+      "data_hora": "2026-12-28T08:50:54-03:00",
+      "quantidade": 16,
+      "minutos": 0
     }
   ],
   "inicio_periodo": "2026-11-24",
-  "atualizado_em": "2026-12-28T08:06:40-03:00",
+  "atualizado_em": "2026-12-28T08:51:13-03:00",
   "total_minutos": 0.0,
-  "itens": 46,
-  "execucoes": 39,
+  "itens": 62,
+  "execucoes": 40,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -327,12 +333,12 @@
     },
     {
       "id": "saida_f51",
-      "itens": 12,
-      "execucoes": 5,
+      "itens": 28,
+      "execucoes": 6,
       "minutos": 0.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-22T15:54:33-03:00",
-      "ultima_quantidade": 1,
+      "ultima_execucao": "2026-12-28T08:50:54-03:00",
+      "ultima_quantidade": 16,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
