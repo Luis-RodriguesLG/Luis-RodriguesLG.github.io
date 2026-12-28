@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T13:21:39-03:00",
+  "atualizado_em": "2026-12-28T13:28:39-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1109,13 +1109,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 2455,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções",
+      "itens_processados": 2480,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 7,
-      "itens": 2461,
+      "execucoes": 8,
+      "itens": 2486,
       "fluxos": 6,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -1128,6 +1128,12 @@
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 6,
           "itens": 6
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 1,
+          "itens": 25
         }
       ],
       "por_fluxo": [
@@ -2259,13 +2265,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 2455,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções",
+      "itens_processados": 2480,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **25** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 7,
-      "itens": 2461,
+      "execucoes": 8,
+      "itens": 2486,
       "fluxos": 6,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -2278,6 +2284,12 @@
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 6,
           "itens": 6
+        },
+        {
+          "id": "suframa_confirmacao",
+          "nome": "Confirmação de recebimento SUFRAMA",
+          "execucoes": 1,
+          "itens": 25
         }
       ],
       "por_fluxo": [
