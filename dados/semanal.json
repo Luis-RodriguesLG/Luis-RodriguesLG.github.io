@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T14:00:49-03:00",
+  "atualizado_em": "2026-12-28T14:18:06-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1109,13 +1109,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 2504,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas",
+      "itens_processados": 2505,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 8,
-      "itens": 2510,
+      "execucoes": 9,
+      "itens": 2511,
       "fluxos": 6,
-      "robos": 2,
+      "robos": 3,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -1128,6 +1128,12 @@
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 6,
           "itens": 6
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 1,
+          "itens": 1
         },
         {
           "id": "suframa_confirmacao",
@@ -2265,13 +2271,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 2504,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas",
+      "itens_processados": 2505,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 8,
-      "itens": 2510,
+      "execucoes": 9,
+      "itens": 2511,
       "fluxos": 6,
-      "robos": 2,
+      "robos": 3,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -2284,6 +2290,12 @@
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 6,
           "itens": 6
+        },
+        {
+          "id": "lancamento_remessa",
+          "nome": "Lançamento de Remessa",
+          "execucoes": 1,
+          "itens": 1
         },
         {
           "id": "suframa_confirmacao",
