@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T12:43:37-03:00",
+  "atualizado_em": "2026-12-28T13:21:39-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1109,14 +1109,20 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 0,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **6** execuções",
+      "itens_processados": 2455,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções",
       "inclui_estimativas": false,
-      "execucoes": 6,
-      "itens": 6,
+      "execucoes": 7,
+      "itens": 2461,
       "fluxos": 6,
-      "robos": 0,
+      "robos": 1,
       "por_automacao": [
+        {
+          "id": "analise_nf_sem_cte",
+          "nome": "Análise de NF sem CTE - MANAUS",
+          "execucoes": 1,
+          "itens": 2455
+        },
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
@@ -2253,14 +2259,20 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 0,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **6** execuções",
+      "itens_processados": 2455,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **6** execuções",
       "inclui_estimativas": false,
-      "execucoes": 6,
-      "itens": 6,
+      "execucoes": 7,
+      "itens": 2461,
       "fluxos": 6,
-      "robos": 0,
+      "robos": 1,
       "por_automacao": [
+        {
+          "id": "analise_nf_sem_cte",
+          "nome": "Análise de NF sem CTE - MANAUS",
+          "execucoes": 1,
+          "itens": 2455
+        },
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
