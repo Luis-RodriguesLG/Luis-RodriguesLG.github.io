@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T07:33:53-03:00",
+  "atualizado_em": "2026-12-28T08:06:40-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1110,24 +1110,24 @@
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
       "itens_processados": 0,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **1** execução",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **2** execuções",
       "inclui_estimativas": false,
-      "execucoes": 1,
-      "itens": 1,
-      "fluxos": 1,
+      "execucoes": 2,
+      "itens": 2,
+      "fluxos": 2,
       "robos": 0,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 1,
-          "itens": 1
+          "execucoes": 2,
+          "itens": 2
         }
       ],
       "por_fluxo": [
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 1
+          "execucoes": 2
         }
       ]
     }
@@ -2242,24 +2242,24 @@
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
       "itens_processados": 0,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **1** execução",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **2** execuções",
       "inclui_estimativas": false,
-      "execucoes": 1,
-      "itens": 1,
-      "fluxos": 1,
+      "execucoes": 2,
+      "itens": 2,
+      "fluxos": 2,
       "robos": 0,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 1,
-          "itens": 1
+          "execucoes": 2,
+          "itens": 2
         }
       ],
       "por_fluxo": [
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 1
+          "execucoes": 2
         }
       ]
     }
