@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T13:28:39-03:00",
+  "atualizado_em": "2026-12-28T13:33:34-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -659,12 +659,12 @@
       "completa": true,
       "periodo": "09/11 a 15/11/2026",
       "itens_processados": 299,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **4** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **2** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
       "inclui_estimativas": false,
-      "execucoes": 39,
+      "execucoes": 37,
       "itens": 323,
       "fluxos": 24,
-      "robos": 15,
+      "robos": 13,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -675,7 +675,7 @@
         {
           "id": "lancamento_armazem",
           "nome": "Lançamento de retorno de Armazém",
-          "execucoes": 4,
+          "execucoes": 2,
           "itens": 69
         },
         {
@@ -726,12 +726,12 @@
       "completa": true,
       "periodo": "16/11 a 22/11/2026",
       "itens_processados": 757,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de retorno de Armazém: **17** execuções · **445** execuções\n\n• Lançamento de Remessa: **20** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de retorno de Armazém: **12** execuções · **445** execuções\n\n• Lançamento de Remessa: **12** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
       "inclui_estimativas": false,
-      "execucoes": 85,
+      "execucoes": 72,
       "itens": 791,
       "fluxos": 34,
-      "robos": 51,
+      "robos": 38,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -742,13 +742,13 @@
         {
           "id": "lancamento_armazem",
           "nome": "Lançamento de retorno de Armazém",
-          "execucoes": 17,
+          "execucoes": 12,
           "itens": 445
         },
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 20,
+          "execucoes": 12,
           "itens": 137
         },
         {
@@ -799,12 +799,12 @@
       "completa": true,
       "periodo": "23/11 a 29/11/2026",
       "itens_processados": 277,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **10** execuções · **195** lançamentos\n\n• Lançamento de Remessa: **6** execuções · **33** remessas\n\n• Relatório diário de Manifestação (QIVE): **1** execução · **1** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **48** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **9** execuções · **195** lançamentos\n\n• Lançamento de Remessa: **4** execuções · **33** remessas\n\n• Relatório diário de Manifestação (QIVE): **1** execução · **1** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **48** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 59,
+      "execucoes": 56,
       "itens": 315,
       "fluxos": 38,
-      "robos": 21,
+      "robos": 18,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -815,13 +815,13 @@
         {
           "id": "lancamento_ipi",
           "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
-          "execucoes": 10,
+          "execucoes": 9,
           "itens": 195
         },
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 6,
+          "execucoes": 4,
           "itens": 33
         },
         {
@@ -866,12 +866,12 @@
       "completa": true,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 219,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **39** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **39** execuções\n\n• Lançamento de Remessa: **1** execução · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
       "inclui_estimativas": false,
-      "execucoes": 46,
+      "execucoes": 45,
       "itens": 258,
       "fluxos": 39,
-      "robos": 7,
+      "robos": 6,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -882,7 +882,7 @@
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 2,
+          "execucoes": 1,
           "itens": 19
         },
         {
@@ -982,12 +982,12 @@
       "completa": true,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 133,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de Remessa: **2** execuções · **18** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de Remessa: **1** execução · **18** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 41,
+      "execucoes": 40,
       "itens": 167,
       "fluxos": 34,
-      "robos": 7,
+      "robos": 6,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -998,7 +998,7 @@
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 2,
+          "execucoes": 1,
           "itens": 18
         },
         {
@@ -1037,12 +1037,12 @@
       "completa": true,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2996,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **6** execuções · **69** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1** execução · **4** lançamentos\n\n• Lançamento de Remessa: **5** execuções · **69** remessas\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **75** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 48,
+      "execucoes": 44,
       "itens": 3029,
       "fluxos": 33,
-      "robos": 15,
+      "robos": 11,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -1065,19 +1065,19 @@
         {
           "id": "lancamento_ipi",
           "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
-          "execucoes": 3,
+          "execucoes": 1,
           "itens": 4
         },
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 6,
+          "execucoes": 5,
           "itens": 69
         },
         {
           "id": "suframa_confirmacao",
           "nome": "Confirmação de recebimento SUFRAMA",
-          "execucoes": 4,
+          "execucoes": 3,
           "itens": 75
         }
       ],
@@ -1815,12 +1815,12 @@
       "completa": true,
       "periodo": "09/11 a 15/11/2026",
       "itens_processados": 299,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **4** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **24** execuções\n\n• Lançamento de retorno de Armazém: **2** execuções · **69** execuções\n\n• Relatório diário de Manifestação (QIVE): **5** execuções · **5** relatórios\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **102** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **123** alterações",
       "inclui_estimativas": false,
-      "execucoes": 39,
+      "execucoes": 37,
       "itens": 323,
       "fluxos": 24,
-      "robos": 15,
+      "robos": 13,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -1831,7 +1831,7 @@
         {
           "id": "lancamento_armazem",
           "nome": "Lançamento de retorno de Armazém",
-          "execucoes": 4,
+          "execucoes": 2,
           "itens": 69
         },
         {
@@ -1882,12 +1882,12 @@
       "completa": true,
       "periodo": "16/11 a 22/11/2026",
       "itens_processados": 757,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de retorno de Armazém: **17** execuções · **445** execuções\n\n• Lançamento de Remessa: **20** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de retorno de Armazém: **12** execuções · **445** execuções\n\n• Lançamento de Remessa: **12** execuções · **137** remessas\n\n• Relatório diário de Manifestação (QIVE): **4** execuções · **4** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **66** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **6** execuções · **105** alterações",
       "inclui_estimativas": false,
-      "execucoes": 85,
+      "execucoes": 72,
       "itens": 791,
       "fluxos": 34,
-      "robos": 51,
+      "robos": 38,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -1898,13 +1898,13 @@
         {
           "id": "lancamento_armazem",
           "nome": "Lançamento de retorno de Armazém",
-          "execucoes": 17,
+          "execucoes": 12,
           "itens": 445
         },
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 20,
+          "execucoes": 12,
           "itens": 137
         },
         {
@@ -1955,12 +1955,12 @@
       "completa": true,
       "periodo": "23/11 a 29/11/2026",
       "itens_processados": 277,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **10** execuções · **195** lançamentos\n\n• Lançamento de Remessa: **6** execuções · **33** remessas\n\n• Relatório diário de Manifestação (QIVE): **1** execução · **1** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **48** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **38** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **9** execuções · **195** lançamentos\n\n• Lançamento de Remessa: **4** execuções · **33** remessas\n\n• Relatório diário de Manifestação (QIVE): **1** execução · **1** relatórios\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **48** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 59,
+      "execucoes": 56,
       "itens": 315,
       "fluxos": 38,
-      "robos": 21,
+      "robos": 18,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -1971,13 +1971,13 @@
         {
           "id": "lancamento_ipi",
           "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
-          "execucoes": 10,
+          "execucoes": 9,
           "itens": 195
         },
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 6,
+          "execucoes": 4,
           "itens": 33
         },
         {
@@ -2022,12 +2022,12 @@
       "completa": true,
       "periodo": "30/11 a 06/12/2026",
       "itens_processados": 219,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **39** execuções\n\n• Lançamento de Remessa: **2** execuções · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **39** execuções\n\n• Lançamento de Remessa: **1** execução · **19** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **79** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **1** execução · **121** alterações",
       "inclui_estimativas": false,
-      "execucoes": 46,
+      "execucoes": 45,
       "itens": 258,
       "fluxos": 39,
-      "robos": 7,
+      "robos": 6,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -2038,7 +2038,7 @@
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 2,
+          "execucoes": 1,
           "itens": 19
         },
         {
@@ -2138,12 +2138,12 @@
       "completa": true,
       "periodo": "14/12 a 20/12/2026",
       "itens_processados": 133,
-      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de Remessa: **2** execuções · **18** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
+      "detalhe_texto": "• Fluxos automatizados (Power Automate): **34** execuções\n\n• Lançamento de Remessa: **1** execução · **18** remessas\n\n• Confirmação de recebimento SUFRAMA: **5** execuções · **115** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 41,
+      "execucoes": 40,
       "itens": 167,
       "fluxos": 34,
-      "robos": 7,
+      "robos": 6,
       "por_automacao": [
         {
           "id": "fluxos_automatizados",
@@ -2154,7 +2154,7 @@
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 2,
+          "execucoes": 1,
           "itens": 18
         },
         {
@@ -2193,12 +2193,12 @@
       "completa": true,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 2996,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **4** lançamentos\n\n• Lançamento de Remessa: **6** execuções · **69** remessas\n\n• Confirmação de recebimento SUFRAMA: **4** execuções · **75** notas confirmadas",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2749** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **33** execuções\n\n• Lançamento de retorno de Armazém: **1** execução · **99** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1** execução · **4** lançamentos\n\n• Lançamento de Remessa: **5** execuções · **69** remessas\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **75** notas confirmadas",
       "inclui_estimativas": false,
-      "execucoes": 48,
+      "execucoes": 44,
       "itens": 3029,
       "fluxos": 33,
-      "robos": 15,
+      "robos": 11,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -2221,19 +2221,19 @@
         {
           "id": "lancamento_ipi",
           "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
-          "execucoes": 3,
+          "execucoes": 1,
           "itens": 4
         },
         {
           "id": "lancamento_remessa",
           "nome": "Lançamento de Remessa",
-          "execucoes": 6,
+          "execucoes": 5,
           "itens": 69
         },
         {
           "id": "suframa_confirmacao",
           "nome": "Confirmação de recebimento SUFRAMA",
-          "execucoes": 4,
+          "execucoes": 3,
           "itens": 75
         }
       ],

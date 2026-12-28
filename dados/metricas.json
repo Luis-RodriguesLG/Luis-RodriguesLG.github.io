@@ -1952,12 +1952,6 @@
       "minutos": 0
     },
     {
-      "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-11T09:19:39-03:00",
-      "quantidade": 23,
-      "minutos": 46
-    },
-    {
       "automacao": "fluxos_automatizados",
       "data_hora": "2026-11-11T09:33:33-03:00",
       "quantidade": 1,
@@ -1976,8 +1970,8 @@
     {
       "automacao": "lancamento_armazem",
       "data_hora": "2026-11-11T09:47:51-03:00",
-      "quantidade": 14,
-      "minutos": 28
+      "quantidade": 37,
+      "minutos": 74
     },
     {
       "automacao": "fluxos_automatizados",
@@ -1995,15 +1989,9 @@
     },
     {
       "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-11T12:17:04-03:00",
-      "quantidade": 6,
-      "minutos": 12
-    },
-    {
-      "automacao": "lancamento_armazem",
       "data_hora": "2026-11-11T12:38:12-03:00",
-      "quantidade": 26,
-      "minutos": 52
+      "quantidade": 32,
+      "minutos": 64
     },
     {
       "automacao": "suframa_confirmacao",
@@ -2185,21 +2173,9 @@
     },
     {
       "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-16T14:11:02-03:00",
-      "quantidade": 1,
-      "minutos": 2
-    },
-    {
-      "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-16T14:23:40-03:00",
-      "quantidade": 1,
-      "minutos": 2
-    },
-    {
-      "automacao": "lancamento_armazem",
       "data_hora": "2026-11-16T14:30:31-03:00",
-      "quantidade": 1,
-      "minutos": 2
+      "quantidade": 3,
+      "minutos": 6
     },
     {
       "automacao": "lancamento_armazem",
@@ -2260,12 +2236,6 @@
       "minutos": 95
     },
     {
-      "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-17T13:32:54-03:00",
-      "quantidade": 1,
-      "minutos": 2
-    },
-    {
       "automacao": "fluxos_automatizados",
       "data_hora": "2026-11-17T13:42:34-03:00",
       "quantidade": 1,
@@ -2275,15 +2245,9 @@
     },
     {
       "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-17T13:50:03-03:00",
-      "quantidade": 2,
-      "minutos": 4
-    },
-    {
-      "automacao": "lancamento_armazem",
       "data_hora": "2026-11-17T13:58:34-03:00",
-      "quantidade": 1,
-      "minutos": 2
+      "quantidade": 4,
+      "minutos": 8
     },
     {
       "automacao": "lancamento_armazem",
@@ -2335,15 +2299,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-18T09:26:25-03:00",
-      "quantidade": 2,
-      "minutos": 2.67
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-18T09:37:51-03:00",
-      "quantidade": 1,
-      "minutos": 1.33
+      "quantidade": 3,
+      "minutos": 4.0
     },
     {
       "automacao": "fluxos_automatizados",
@@ -2421,21 +2379,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-18T13:53:11-03:00",
-      "quantidade": 10,
-      "minutos": 13.33
-    },
-    {
-      "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-18T14:11:14-03:00",
-      "quantidade": 2,
-      "minutos": 2.67
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-18T14:18:11-03:00",
-      "quantidade": 8,
-      "minutos": 10.67
+      "quantidade": 20,
+      "minutos": 26.67
     },
     {
       "automacao": "fluxos_automatizados",
@@ -2447,15 +2393,9 @@
     },
     {
       "automacao": "lancamento_armazem",
-      "data_hora": "2026-11-18T14:47:40-03:00",
-      "quantidade": 3,
-      "minutos": 6
-    },
-    {
-      "automacao": "lancamento_armazem",
       "data_hora": "2026-11-18T15:08:55-03:00",
-      "quantidade": 34,
-      "minutos": 68
+      "quantidade": 37,
+      "minutos": 74
     },
     {
       "automacao": "lancamento_armazem",
@@ -2483,21 +2423,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-18T17:47:12-03:00",
-      "quantidade": 13,
-      "minutos": 17.33
-    },
-    {
-      "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-18T18:13:53-03:00",
-      "quantidade": 13,
-      "minutos": 17.33
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-18T18:24:34-03:00",
-      "quantidade": 3,
-      "minutos": 4.0
+      "quantidade": 29,
+      "minutos": 38.67
     },
     {
       "automacao": "lancamento_remessa",
@@ -2535,15 +2463,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-19T08:43:53-03:00",
-      "quantidade": 2,
-      "minutos": 2.67
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-19T09:07:06-03:00",
-      "quantidade": 2,
-      "minutos": 2.67
+      "quantidade": 4,
+      "minutos": 5.33
     },
     {
       "automacao": "fluxos_automatizados",
@@ -2636,12 +2558,6 @@
       "real": true
     },
     {
-      "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-20T11:25:21-03:00",
-      "quantidade": 6,
-      "minutos": 8.0
-    },
-    {
       "automacao": "lancamento_armazem",
       "data_hora": "2026-11-20T11:34:13-03:00",
       "quantidade": 86,
@@ -2657,15 +2573,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-20T11:52:13-03:00",
-      "quantidade": 15,
-      "minutos": 20.0
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-20T12:20:48-03:00",
-      "quantidade": 9,
-      "minutos": 12.0
+      "quantidade": 30,
+      "minutos": 40.0
     },
     {
       "automacao": "fluxos_automatizados",
@@ -2931,15 +2841,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-26T08:46:38-03:00",
-      "quantidade": 11,
-      "minutos": 14.67
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-26T09:10:38-03:00",
-      "quantidade": 1,
-      "minutos": 1.33
+      "quantidade": 12,
+      "minutos": 16.0
     },
     {
       "automacao": "fluxos_automatizados",
@@ -2979,15 +2883,9 @@
     },
     {
       "automacao": "lancamento_ipi",
-      "data_hora": "2026-11-26T13:21:19-03:00",
-      "quantidade": 1,
-      "minutos": 3
-    },
-    {
-      "automacao": "lancamento_ipi",
       "data_hora": "2026-11-26T13:38:19-03:00",
-      "quantidade": 1,
-      "minutos": 3
+      "quantidade": 2,
+      "minutos": 6
     },
     {
       "automacao": "fluxos_automatizados",
@@ -2999,15 +2897,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-11-26T14:16:07-03:00",
-      "quantidade": 13,
-      "minutos": 17.33
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-11-26T14:33:20-03:00",
-      "quantidade": 3,
-      "minutos": 4.0
+      "quantidade": 16,
+      "minutos": 21.33
     },
     {
       "automacao": "fluxos_automatizados",
@@ -3461,15 +3353,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-12-04T14:09:09-03:00",
-      "quantidade": 12,
-      "minutos": 16.0
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-12-04T14:22:47-03:00",
-      "quantidade": 7,
-      "minutos": 9.33
+      "quantidade": 19,
+      "minutos": 25.33
     },
     {
       "automacao": "visao_credito_bp",
@@ -4065,15 +3951,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-12-19T12:45:13-03:00",
-      "quantidade": 6,
-      "minutos": 8.0
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-12-19T12:56:48-03:00",
-      "quantidade": 12,
-      "minutos": 16.0
+      "quantidade": 18,
+      "minutos": 24.0
     },
     {
       "automacao": "fluxos_automatizados",
@@ -4282,30 +4162,12 @@
       "real": true
     },
     {
-      "automacao": "lancamento_ipi",
-      "data_hora": "2026-12-23T13:49:40-03:00",
-      "quantidade": 1,
-      "minutos": 3
-    },
-    {
       "automacao": "fluxos_automatizados",
       "data_hora": "2026-12-23T13:50:21-03:00",
       "quantidade": 1,
       "minutos": 1,
       "fluxo": "Confirmações SIMNAC",
       "real": true
-    },
-    {
-      "automacao": "suframa_confirmacao",
-      "data_hora": "2026-12-23T13:52:27-03:00",
-      "quantidade": 25,
-      "minutos": 125
-    },
-    {
-      "automacao": "lancamento_ipi",
-      "data_hora": "2026-12-23T13:55:01-03:00",
-      "quantidade": 1,
-      "minutos": 3
     },
     {
       "automacao": "fluxos_automatizados",
@@ -4318,14 +4180,14 @@
     {
       "automacao": "lancamento_ipi",
       "data_hora": "2026-12-23T14:00:57-03:00",
-      "quantidade": 2,
-      "minutos": 6
+      "quantidade": 4,
+      "minutos": 12
     },
     {
       "automacao": "suframa_confirmacao",
       "data_hora": "2026-12-23T14:19:42-03:00",
-      "quantidade": 25,
-      "minutos": 125
+      "quantidade": 50,
+      "minutos": 250
     },
     {
       "automacao": "fluxos_automatizados",
@@ -4387,15 +4249,9 @@
     },
     {
       "automacao": "lancamento_remessa",
-      "data_hora": "2026-12-24T12:00:05-03:00",
-      "quantidade": 13,
-      "minutos": 17.33
-    },
-    {
-      "automacao": "lancamento_remessa",
       "data_hora": "2026-12-24T12:25:32-03:00",
-      "quantidade": 5,
-      "minutos": 6.67
+      "quantidade": 18,
+      "minutos": 24.0
     },
     {
       "automacao": "fluxos_automatizados",
@@ -4499,17 +4355,17 @@
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-28T13:28:39-03:00",
+  "atualizado_em": "2026-12-28T13:33:34-03:00",
   "total_minutos": 12393.5,
   "itens": 9022,
-  "execucoes": 633,
+  "execucoes": 609,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
     {
       "id": "suframa_confirmacao",
       "itens": 1081,
-      "execucoes": 54,
+      "execucoes": 53,
       "minutos": 5405.0,
       "sem_estimativa": false,
       "ultima_execucao": "2026-12-28T13:28:23-03:00",
@@ -4525,11 +4381,11 @@
     {
       "id": "lancamento_ipi",
       "itens": 822,
-      "execucoes": 30,
+      "execucoes": 27,
       "minutos": 2466.0,
       "sem_estimativa": false,
       "ultima_execucao": "2026-12-23T14:00:57-03:00",
-      "ultima_quantidade": 2,
+      "ultima_quantidade": 4,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": true,
@@ -4557,7 +4413,7 @@
     {
       "id": "lancamento_armazem",
       "itens": 613,
-      "execucoes": 22,
+      "execucoes": 15,
       "minutos": 1226.0,
       "sem_estimativa": false,
       "ultima_execucao": "2026-12-21T16:20:39-03:00",
@@ -4663,11 +4519,11 @@
     {
       "id": "lancamento_remessa",
       "itens": 321,
-      "execucoes": 40,
+      "execucoes": 27,
       "minutos": 428.0,
       "sem_estimativa": false,
       "ultima_execucao": "2026-12-24T12:25:32-03:00",
-      "ultima_quantidade": 5,
+      "ultima_quantidade": 18,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": false,
