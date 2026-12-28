@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T11:47:02-03:00",
+  "atualizado_em": "2026-12-28T07:33:54-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -92,7 +92,7 @@
     "2026-12-21": {
       "inicio": "2026-12-21",
       "fim": "2026-12-27",
-      "completa": false,
+      "completa": true,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 17,
       "detalhe_texto": "• Conciliação APB (Contas a Pagar): **4** execuções · **4** processos\n\n• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **5** execuções · **12** documentos",
@@ -216,7 +216,7 @@
     {
       "inicio": "2026-12-21",
       "fim": "2026-12-27",
-      "completa": false,
+      "completa": true,
       "periodo": "21/12 a 27/12/2026",
       "itens_processados": 17,
       "detalhe_texto": "• Conciliação APB (Contas a Pagar): **4** execuções · **4** processos\n\n• RPA ESTORNOS - FBRA: **1** execução · **1** documentos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **5** execuções · **12** documentos",
