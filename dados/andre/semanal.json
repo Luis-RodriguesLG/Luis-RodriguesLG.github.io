@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T09:43:17-03:00",
+  "atualizado_em": "2026-12-28T09:46:38-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -128,14 +128,20 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 16,
-      "detalhe_texto": "• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **16** documentos",
+      "itens_processados": 17,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **1** execução · **1** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **16** documentos",
       "inclui_estimativas": false,
-      "execucoes": 1,
-      "itens": 16,
+      "execucoes": 2,
+      "itens": 17,
       "fluxos": 0,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
+        {
+          "id": "conciliacao_apb",
+          "nome": "Conciliação APB (Contas a Pagar)",
+          "execucoes": 1,
+          "itens": 1
+        },
         {
           "id": "saida_f51",
           "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
@@ -274,14 +280,20 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 16,
-      "detalhe_texto": "• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **16** documentos",
+      "itens_processados": 17,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **1** execução · **1** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **16** documentos",
       "inclui_estimativas": false,
-      "execucoes": 1,
-      "itens": 16,
+      "execucoes": 2,
+      "itens": 17,
       "fluxos": 0,
-      "robos": 1,
+      "robos": 2,
       "por_automacao": [
+        {
+          "id": "conciliacao_apb",
+          "nome": "Conciliação APB (Contas a Pagar)",
+          "execucoes": 1,
+          "itens": 1
+        },
         {
           "id": "saida_f51",
           "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
