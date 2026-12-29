@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T08:57:28-03:00",
+  "atualizado_em": "2026-12-29T09:37:13-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -128,13 +128,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 19,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **3** execuções · **3** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **16** documentos",
+      "itens_processados": 34,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **3** execuções · **3** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **2** execuções · **31** documentos",
       "inclui_estimativas": false,
-      "execucoes": 4,
-      "itens": 19,
+      "execucoes": 5,
+      "itens": 34,
       "fluxos": 0,
-      "robos": 4,
+      "robos": 5,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
@@ -145,8 +145,8 @@
         {
           "id": "saida_f51",
           "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
-          "execucoes": 1,
-          "itens": 16
+          "execucoes": 2,
+          "itens": 31
         }
       ],
       "por_fluxo": []
@@ -280,13 +280,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 19,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **3** execuções · **3** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **1** execução · **16** documentos",
+      "itens_processados": 34,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **3** execuções · **3** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **2** execuções · **31** documentos",
       "inclui_estimativas": false,
-      "execucoes": 4,
-      "itens": 19,
+      "execucoes": 5,
+      "itens": 34,
       "fluxos": 0,
-      "robos": 4,
+      "robos": 5,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
@@ -297,8 +297,8 @@
         {
           "id": "saida_f51",
           "nome": "RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51",
-          "execucoes": 1,
-          "itens": 16
+          "execucoes": 2,
+          "itens": 31
         }
       ],
       "por_fluxo": []
