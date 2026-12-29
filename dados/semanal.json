@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:28:56-03:00",
+  "atualizado_em": "2026-12-29T11:47:12-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1110,11 +1110,11 @@
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
       "itens_processados": 2508,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **10** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **11** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
       "inclui_estimativas": false,
-      "execucoes": 15,
-      "itens": 2518,
-      "fluxos": 10,
+      "execucoes": 16,
+      "itens": 2519,
+      "fluxos": 11,
       "robos": 5,
       "por_automacao": [
         {
@@ -1126,8 +1126,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 10,
-          "itens": 10
+          "execucoes": 11,
+          "itens": 11
         },
         {
           "id": "lancamento_remessa",
@@ -1159,7 +1159,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 1
+          "execucoes": 2
         },
         {
           "nome": "Relatório de Manifestação",
@@ -2278,11 +2278,11 @@
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
       "itens_processados": 2508,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **10** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **11** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **1** execução · **49** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
       "inclui_estimativas": false,
-      "execucoes": 15,
-      "itens": 2518,
-      "fluxos": 10,
+      "execucoes": 16,
+      "itens": 2519,
+      "fluxos": 11,
       "robos": 5,
       "por_automacao": [
         {
@@ -2294,8 +2294,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 10,
-          "itens": 10
+          "execucoes": 11,
+          "itens": 11
         },
         {
           "id": "lancamento_remessa",
@@ -2327,7 +2327,7 @@
         },
         {
           "nome": "Extração de dados (Power BI)",
-          "execucoes": 1
+          "execucoes": 2
         },
         {
           "nome": "Relatório de Manifestação",
