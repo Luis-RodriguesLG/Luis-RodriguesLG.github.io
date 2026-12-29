@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T19:17:59-03:00",
+  "atualizado_em": "2026-12-29T19:31:32-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1109,13 +1109,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 2530,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **71** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
+      "itens_processados": 2531,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1** execução · **1** lançamentos\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **71** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
       "inclui_estimativas": false,
-      "execucoes": 19,
-      "itens": 2543,
+      "execucoes": 20,
+      "itens": 2544,
       "fluxos": 13,
-      "robos": 6,
+      "robos": 7,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -1128,6 +1128,12 @@
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 13,
           "itens": 13
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 1
         },
         {
           "id": "lancamento_remessa",
@@ -2277,13 +2283,13 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 2530,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **71** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
+      "itens_processados": 2531,
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **13** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **1** execução · **1** lançamentos\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **2** execuções · **71** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
       "inclui_estimativas": false,
-      "execucoes": 19,
-      "itens": 2543,
+      "execucoes": 20,
+      "itens": 2544,
       "fluxos": 13,
-      "robos": 6,
+      "robos": 7,
       "por_automacao": [
         {
           "id": "analise_nf_sem_cte",
@@ -2296,6 +2302,12 @@
           "nome": "Fluxos automatizados (Power Automate)",
           "execucoes": 13,
           "itens": 13
+        },
+        {
+          "id": "lancamento_ipi",
+          "nome": "Lançamento de Complemento de Impostos (IPI/ICMS)",
+          "execucoes": 1,
+          "itens": 1
         },
         {
           "id": "lancamento_remessa",
