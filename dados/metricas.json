@@ -4522,13 +4522,19 @@
       "data_hora": "2026-12-30T20:25:39-03:00",
       "quantidade": 1,
       "minutos": 3
+    },
+    {
+      "automacao": "lancamento_ipi",
+      "data_hora": "2026-12-30T20:59:14-03:00",
+      "quantidade": 20,
+      "minutos": 60
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-30T20:25:56-03:00",
-  "total_minutos": 12887.8,
-  "itens": 9139,
-  "execucoes": 632,
+  "atualizado_em": "2026-12-30T20:59:31-03:00",
+  "total_minutos": 12947.8,
+  "itens": 9159,
+  "execucoes": 633,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4550,12 +4556,12 @@
     },
     {
       "id": "lancamento_ipi",
-      "itens": 827,
-      "execucoes": 29,
-      "minutos": 2481.0,
+      "itens": 847,
+      "execucoes": 30,
+      "minutos": 2541.0,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-30T20:25:39-03:00",
-      "ultima_quantidade": 1,
+      "ultima_execucao": "2026-12-30T20:59:14-03:00",
+      "ultima_quantidade": 20,
       "fluxos": [],
       "nota_tempo": null,
       "estimado": true,
@@ -4738,7 +4744,7 @@
     },
     {
       "mes": "2026-12",
-      "minutos": 3204.5
+      "minutos": 3264.5
     }
   ],
   "programadas": []
