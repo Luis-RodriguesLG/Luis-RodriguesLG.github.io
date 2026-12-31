@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T10:28:05-03:00",
+  "atualizado_em": "2026-12-31T10:48:23-03:00",
   "por_inicio": {
     "2026-11-23": {
       "inicio": "2026-11-23",
@@ -128,19 +128,19 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 94,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **3** execuções · **3** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **7** execuções · **91** documentos",
+      "itens_processados": 95,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **4** execuções · **4** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **7** execuções · **91** documentos",
       "inclui_estimativas": false,
-      "execucoes": 10,
-      "itens": 94,
+      "execucoes": 11,
+      "itens": 95,
       "fluxos": 0,
-      "robos": 10,
+      "robos": 11,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
           "nome": "Conciliação APB (Contas a Pagar)",
-          "execucoes": 3,
-          "itens": 3
+          "execucoes": 4,
+          "itens": 4
         },
         {
           "id": "saida_f51",
@@ -280,19 +280,19 @@
       "fim": "2027-01-03",
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
-      "itens_processados": 94,
-      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **3** execuções · **3** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **7** execuções · **91** documentos",
+      "itens_processados": 95,
+      "detalhe_texto": "• Conciliação APB (Contas a Pagar): **4** execuções · **4** processos\n\n• RPA LANÇAR SAÍDA DE PAGAMENTOS - F-51: **7** execuções · **91** documentos",
       "inclui_estimativas": false,
-      "execucoes": 10,
-      "itens": 94,
+      "execucoes": 11,
+      "itens": 95,
       "fluxos": 0,
-      "robos": 10,
+      "robos": 11,
       "por_automacao": [
         {
           "id": "conciliacao_apb",
           "nome": "Conciliação APB (Contas a Pagar)",
-          "execucoes": 3,
-          "itens": 3
+          "execucoes": 4,
+          "itens": 4
         },
         {
           "id": "saida_f51",
