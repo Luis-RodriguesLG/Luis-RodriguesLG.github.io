@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T22:03:20-03:00",
+  "atualizado_em": "2026-12-31T08:23:50-03:00",
   "por_inicio": {
     "2026-08-10": {
       "inicio": "2026-08-10",
@@ -1110,11 +1110,11 @@
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
       "itens_processados": 2601,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **25** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **25** lançamentos\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **117** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **26** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **25** lançamentos\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **117** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
       "inclui_estimativas": false,
-      "execucoes": 35,
-      "itens": 2626,
-      "fluxos": 25,
+      "execucoes": 36,
+      "itens": 2627,
+      "fluxos": 26,
       "robos": 10,
       "por_automacao": [
         {
@@ -1126,8 +1126,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 25,
-          "itens": 25
+          "execucoes": 26,
+          "itens": 26
         },
         {
           "id": "lancamento_ipi",
@@ -1161,7 +1161,7 @@
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 16
+          "execucoes": 17
         },
         {
           "nome": "Extração de dados (Power BI)",
@@ -2284,11 +2284,11 @@
       "completa": false,
       "periodo": "28/12 a 03/01/2027",
       "itens_processados": 2601,
-      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **25** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **25** lançamentos\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **117** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
+      "detalhe_texto": "• Análise de NF sem CTE - MANAUS: **1** execução · **2455** chaves conferidas\n\n• Fluxos automatizados (Power Automate): **26** execuções\n\n• Lançamento de Complemento de Impostos (IPI/ICMS): **3** execuções · **25** lançamentos\n\n• Lançamento de Remessa: **1** execução · **1** remessas\n\n• Confirmação de recebimento SUFRAMA: **3** execuções · **117** notas confirmadas\n\n• Alteração no Cadastro de Clientes: **2** execuções · **3** alterações",
       "inclui_estimativas": false,
-      "execucoes": 35,
-      "itens": 2626,
-      "fluxos": 25,
+      "execucoes": 36,
+      "itens": 2627,
+      "fluxos": 26,
       "robos": 10,
       "por_automacao": [
         {
@@ -2300,8 +2300,8 @@
         {
           "id": "fluxos_automatizados",
           "nome": "Fluxos automatizados (Power Automate)",
-          "execucoes": 25,
-          "itens": 25
+          "execucoes": 26,
+          "itens": 26
         },
         {
           "id": "lancamento_ipi",
@@ -2335,7 +2335,7 @@
         },
         {
           "nome": "Captura de Dados do Teams (SCI e Transitória)",
-          "execucoes": 16
+          "execucoes": 17
         },
         {
           "nome": "Extração de dados (Power BI)",
