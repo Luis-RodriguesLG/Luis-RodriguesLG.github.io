@@ -4608,13 +4608,29 @@
       "minutos": 0,
       "fluxo": "Captura de Dados do Teams (SCI e Transitória)",
       "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2027-01-01T09:42:59-03:00",
+      "quantidade": 1,
+      "minutos": 1,
+      "fluxo": "Relatório de Manifestação",
+      "real": true
+    },
+    {
+      "automacao": "fluxos_automatizados",
+      "data_hora": "2027-01-01T09:42:59-03:00",
+      "quantidade": 1,
+      "minutos": 0.5,
+      "fluxo": "Alerta no Teams",
+      "real": true
     }
   ],
   "inicio_periodo": "2026-08-10",
-  "atualizado_em": "2026-12-31T14:00:48-03:00",
-  "total_minutos": 12952.3,
-  "itens": 9169,
-  "execucoes": 643,
+  "atualizado_em": "2027-01-01T09:43:12-03:00",
+  "total_minutos": 12953.8,
+  "itens": 9171,
+  "execucoes": 645,
   "horas_por_dia_util": 8,
   "custo_hora_analista": null,
   "automacoes": [
@@ -4700,11 +4716,11 @@
     },
     {
       "id": "fluxos_automatizados",
-      "itens": 426,
-      "execucoes": 426,
-      "minutos": 485.0,
+      "itens": 428,
+      "execucoes": 428,
+      "minutos": 486.5,
       "sem_estimativa": false,
-      "ultima_execucao": "2026-12-31T12:30:58-03:00",
+      "ultima_execucao": "2027-01-01T09:42:59-03:00",
       "ultima_quantidade": 1,
       "fluxos": [
         {
@@ -4712,16 +4728,16 @@
           "minutos": 1,
           "freq": "dias úteis · e-mail",
           "inicio": "2026-08-17",
-          "execucoes": 94,
-          "minutos_total": 94.0
+          "execucoes": 95,
+          "minutos_total": 95.0
         },
         {
           "nome": "Alerta no Teams",
           "minutos": 0.5,
           "freq": "dias úteis · Teams",
           "inicio": "2026-09-28",
-          "execucoes": 66,
-          "minutos_total": 33.0,
+          "execucoes": 67,
+          "minutos_total": 33.5,
           "grupo": "Relatório de Manifestação"
         },
         {
@@ -4825,6 +4841,10 @@
     {
       "mes": "2026-12",
       "minutos": 3269.0
+    },
+    {
+      "mes": "2027-01",
+      "minutos": 1.5
     }
   ],
   "programadas": []
